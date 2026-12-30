@@ -1,0 +1,90 @@
+{
+ "today": {
+  "calls": {
+   "middle": 1825.0,
+   "low": 1711.0,
+   "high": 1945.5
+  },
+  "answered": {
+   "middle": 59.5,
+   "low": 56.5,
+   "high": 62.2
+  },
+  "answered_monday_before_10": {
+   "middle": 34.8,
+   "low": 27.6,
+   "high": 44.3
+  }
+ },
+ "third person": {
+  "calls": {
+   "middle": 1650.5,
+   "low": 1549.8,
+   "high": 1775.0
+  },
+  "answered": {
+   "middle": 72.5,
+   "low": 69.0,
+   "high": 75.9
+  },
+  "answered_monday_before_10": {
+   "middle": 53.4,
+   "low": 44.3,
+   "high": 67.5
+  }
+ },
+ "text": {
+  "calls": {
+   "middle": 1397.5,
+   "low": 1288.0,
+   "high": 1509.1
+  },
+  "answered": {
+   "middle": 67.3,
+   "low": 63.6,
+   "high": 70.5
+  },
+  "answered_monday_before_10": {
+   "middle": 41.7,
+   "low": 32.4,
+   "high": 51.6
+  }
+ },
+ "text and third person": {
+  "calls": {
+   "middle": 1274.0,
+   "low": 1188.0,
+   "high": 1364.0
+  },
+  "answered": {
+   "middle": 80.2,
+   "low": 76.6,
+   "high": 83.2
+  },
+  "answered_monday_before_10": {
+   "middle": 64.6,
+   "low": 51.2,
+   "high": 76.6
+  }
+ },
+ "text, by how many people reply": {
+  "10%": 60.9,
+  "20%": 63.6,
+  "40%": 67.2,
+  "60%": 71.6
+ },
+ "one week": {
+  "calls": 1870,
+  "answered": 1079,
+  "why": {
+   "Change or cancel an appointment": 462,
+   "Check when an appointment is": 233,
+   "Book a new appointment": 305,
+   "Ask about a test result": 170,
+   "Ask about a prescription": 113,
+   "Ask about a letter": 62,
+   "Something else": 49
+  },
+  "first calls": 1394
+ }
+}

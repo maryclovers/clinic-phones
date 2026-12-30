@@ -1,0 +1,44 @@
+[
+ {"n":1,"when":"Must","who":"patient","want":"a text a week before my appointment that tells me when and where it is","why":"I do not have to ring just to check","from":"Check when an appointment is, 17% of calls","tests":[
+  ["I have an appointment on 14 May at 10:20","it is 7 days before","I get one text with the day, the time, the building and the clinic phone number"],
+  ["my appointment was booked only 3 days ahead","it is saved","I get the text straight away, once"],
+  ["my appointment is moved after the text went out","the new time is saved","I get a new text that says the old time no longer counts"]]},
+ {"n":2,"when":"Must","who":"patient","want":"to cancel by replying to the text","why":"I do not hold on the phone to give a slot back","from":"Change or cancel, 33% of calls","tests":[
+  ["I have been sent the text","I reply 3","the slot is free within 5 minutes and I get a reply that says it is cancelled"],
+  ["I replied 3 by mistake","I reply UNDO within 30 minutes","I have my old slot back, or a receptionist rings me that day if it has gone"],
+  ["I reply 3 twice","the second one arrives","nothing else changes and I get the same answer"]]},
+ {"n":3,"when":"Must","who":"patient","want":"to pick a new time by text","why":"changing it is as easy as cancelling it","from":"Change or cancel, 33% of calls","tests":[
+  ["I have been sent the text","I reply 2","I am sent the next 3 free times with the same person"],
+  ["somebody else takes the time I picked","I reply with that number","I am told it has gone and offered 3 more, and my old slot is still mine"],
+  ["I never answer the 3 times","24 hours pass","my old appointment stays as it was"]]},
+ {"n":4,"when":"Must","who":"patient without a mobile","want":"to be treated exactly the same as everybody else","why":"I do not lose my appointment because I cannot text","from":"Ada, who is 78 and has a landline","tests":[
+  ["there is no mobile number on my record","the texts go out","I am on a list for a letter or a call the same day"],
+  ["I never reply to anything","my appointment day comes","my appointment is still there"],
+  ["I ring instead","a receptionist answers","they can see and change everything that the text could change"]]},
+ {"n":5,"when":"Must","who":"clinician","want":"to choose which clinics cannot be changed by text","why":"nobody pushes back an urgent appointment without a person asking why","from":"The consultant, who said no to the first idea","tests":[
+  ["my clinic is marked as urgent","a patient replies 2 or 3","nothing moves, and the patient is told a person will ring them today"],
+  ["a new clinic is set up","nobody has marked it yet","it is treated as urgent until somebody says it is not"]]},
+ {"n":6,"when":"Must","who":"receptionist","want":"one list of the replies that the system did not understand","why":"nobody falls down a gap","from":"The reception lead","tests":[
+  ["a patient replies can my son come instead","it arrives","it is on my list within a minute with their name and appointment"],
+  ["a reply has been on the list for 4 working hours","nobody has opened it","it turns red and the reception lead gets an email"],
+  ["I deal with one","I mark it done","it keeps my name and the time, and it cannot be deleted"]]},
+ {"n":7,"when":"Must","who":"patient","want":"the text not to say what the appointment is for","why":"nobody who picks up my phone finds out","from":"A patient on the clinic's panel","tests":[
+  ["my appointment is at the sexual health clinic","the text goes out","it gives the building and the room and does not name the clinic"],
+  ["any clinic sends a text","the wording is checked","there is no diagnosis, no test and no clinic name in it"]]},
+ {"n":8,"when":"Must","who":"patient who is getting worse","want":"to be told what to do if I text that I feel ill","why":"I am not left waiting for an answer that nobody will send tonight","from":"The clinical safety lead","tests":[
+  ["it is 9pm","I reply with chest pain or cannot breathe","I am told straight away to ring 999, and that nobody is reading these texts now"],
+  ["I reply that I feel worse, without those words","it arrives","I am told to ring 111, and it goes to the top of the list for the morning"],
+  ["any text goes out","it is read","it says that nobody can help with an emergency on this number"]]},
+ {"n":9,"when":"Should","who":"receptionist","want":"a cancelled slot to be offered to the next person waiting","why":"a clinic hour is not wasted","from":"The clinic manager","tests":[
+  ["a slot opens up more than 24 hours ahead","it is cancelled","the first person waiting for that clinic gets the offer and has 2 hours to answer"],
+  ["they do not answer","2 hours pass","it goes to the next person, and the first one keeps their place in the queue"]]},
+ {"n":10,"when":"Should","who":"clinic manager","want":"to see how many calls were answered in each hour","why":"I can put people where the calls are","from":"The clinic manager","tests":[
+  ["yesterday has finished","I open the page","I see calls, answered calls and the usual wait for every hour"],
+  ["somebody rang 4 times","I look at the count","it shows 4 calls from 1 person, so I do not think 4 people rang"]]},
+ {"n":11,"when":"Should","who":"patient who cannot read the usual text","want":"to get it in the way I need","why":"I can deal with my own appointment","from":"The Accessible Information Standard, and reception","tests":[
+  ["my record says large print or a phone call","the texts go out","I get a letter in large print or a call, and no text"],
+  ["my record says I read Polish","the text goes out","it is in Polish, using wording that a translator has checked"]]},
+ {"n":12,"when":"Could","who":"patient who has to ring","want":"to keep my place in the queue and be called back","why":"I am not paying to listen to music","from":"Everybody who rings on a Monday","tests":[
+  ["I have waited 3 minutes","I press 1","I am rung back when I would have reached the front"],
+  ["I miss the call back","10 minutes pass","I am rung once more, and then it goes on the reception list"]]}
+]

@@ -1,0 +1,1871 @@
+day,time,reason,attempt,waited_minutes,answered
+Monday,08:30,Book a new appointment,1,0.0,yes
+Monday,08:30,Ask about a prescription,1,0.0,yes
+Monday,08:30,Check when an appointment is,1,2.5,yes
+Monday,08:31,Book a new appointment,1,1.7,no
+Monday,08:31,Change or cancel an appointment,1,2.0,yes
+Monday,08:32,Check when an appointment is,1,2.9,yes
+Monday,08:34,Check when an appointment is,1,0.2,no
+Monday,08:34,Change or cancel an appointment,1,2.1,yes
+Monday,08:35,Ask about a test result,1,2.1,yes
+Monday,08:36,Check when an appointment is,1,3.0,no
+Monday,08:36,Something else,1,3.2,yes
+Monday,08:36,Book a new appointment,1,4.4,yes
+Monday,08:37,Book a new appointment,1,4.1,yes
+Monday,08:37,Book a new appointment,1,3.7,no
+Monday,08:38,Book a new appointment,1,3.7,no
+Monday,08:38,Change or cancel an appointment,1,3.3,no
+Monday,08:39,Check when an appointment is,1,3.8,no
+Monday,08:39,Change or cancel an appointment,1,0.3,no
+Monday,08:41,Check when an appointment is,1,3.5,yes
+Monday,08:43,Change or cancel an appointment,1,4.0,no
+Monday,08:43,Something else,1,3.0,no
+Monday,08:44,Change or cancel an appointment,1,1.4,no
+Monday,08:44,Book a new appointment,1,1.5,no
+Monday,08:45,Change or cancel an appointment,1,2.9,yes
+Monday,08:45,Ask about a prescription,1,0.3,no
+Monday,08:45,Book a new appointment,1,0.9,no
+Monday,08:45,Change or cancel an appointment,1,5.0,yes
+Monday,08:46,Ask about a prescription,1,0.4,no
+Monday,08:46,Ask about a letter,1,0.6,no
+Monday,08:47,Change or cancel an appointment,2,2.8,yes
+Monday,08:48,Ask about a letter,1,4.9,yes
+Monday,08:48,Book a new appointment,1,3.6,no
+Monday,08:48,Change or cancel an appointment,1,2.2,no
+Monday,08:49,Change or cancel an appointment,1,0.0,no
+Monday,08:50,Ask about a letter,1,0.2,no
+Monday,08:52,Book a new appointment,1,0.7,no
+Monday,08:53,Change or cancel an appointment,1,0.1,yes
+Monday,08:53,Ask about a prescription,1,0.3,no
+Monday,08:53,Book a new appointment,1,2.4,yes
+Monday,08:54,Book a new appointment,1,2.0,no
+Monday,08:54,Check when an appointment is,1,0.1,no
+Monday,08:55,Check when an appointment is,1,0.2,no
+Monday,08:56,Change or cancel an appointment,1,2.3,yes
+Monday,08:56,Change or cancel an appointment,1,2.0,no
+Monday,08:57,Ask about a prescription,1,2.6,no
+Monday,08:58,Check when an appointment is,2,0.7,no
+Monday,08:59,Check when an appointment is,1,1.1,yes
+Monday,08:59,Book a new appointment,1,2.8,yes
+Monday,09:00,Ask about a prescription,1,3.1,yes
+Monday,09:00,Change or cancel an appointment,1,0.5,no
+Monday,09:01,Book a new appointment,1,3.1,no
+Monday,09:01,Check when an appointment is,1,1.5,no
+Monday,09:03,Book a new appointment,1,1.3,no
+Monday,09:03,Ask about a letter,2,0.1,no
+Monday,09:04,Book a new appointment,1,1.2,yes
+Monday,09:05,Change or cancel an appointment,2,0.3,yes
+Monday,09:07,Change or cancel an appointment,1,0.7,yes
+Monday,09:08,Something else,1,1.0,no
+Monday,09:08,Change or cancel an appointment,2,1.5,yes
+Monday,09:09,Check when an appointment is,1,1.3,no
+Monday,09:09,Check when an appointment is,2,2.4,yes
+Monday,09:10,Book a new appointment,1,2.3,no
+Monday,09:11,Book a new appointment,1,1.6,yes
+Monday,09:12,Change or cancel an appointment,1,0.0,no
+Monday,09:12,Change or cancel an appointment,1,1.7,yes
+Monday,09:13,Check when an appointment is,1,2.6,yes
+Monday,09:13,Book a new appointment,2,5.1,yes
+Monday,09:14,Change or cancel an appointment,2,0.7,no
+Monday,09:14,Ask about a letter,2,0.5,no
+Monday,09:15,Ask about a test result,1,3.1,no
+Monday,09:16,Ask about a test result,1,3.3,yes
+Monday,09:19,Ask about a letter,3,4.8,yes
+Monday,09:19,Ask about a test result,1,3.2,no
+Monday,09:20,Change or cancel an appointment,1,5.8,yes
+Monday,09:20,Ask about a letter,1,0.3,no
+Monday,09:20,Ask about a test result,1,5.5,no
+Monday,09:21,Ask about a prescription,1,0.1,no
+Monday,09:21,Book a new appointment,1,3.4,no
+Monday,09:22,Ask about a letter,1,3.7,no
+Monday,09:22,Ask about a prescription,2,4.3,yes
+Monday,09:23,Change or cancel an appointment,1,3.7,yes
+Monday,09:24,Change or cancel an appointment,2,3.1,no
+Monday,09:24,Check when an appointment is,2,4.3,yes
+Monday,09:24,Change or cancel an appointment,1,3.0,no
+Monday,09:24,Book a new appointment,2,4.9,yes
+Monday,09:25,Change or cancel an appointment,1,0.4,no
+Monday,09:25,Change or cancel an appointment,2,4.6,no
+Monday,09:25,Change or cancel an appointment,1,6.1,no
+Monday,09:25,Change or cancel an appointment,1,4.2,no
+Monday,09:25,Change or cancel an appointment,1,6.2,yes
+Monday,09:26,Book a new appointment,1,2.2,no
+Monday,09:28,Change or cancel an appointment,2,1.1,no
+Monday,09:29,Book a new appointment,2,7.3,no
+Monday,09:30,Change or cancel an appointment,1,6.4,yes
+Monday,09:30,Book a new appointment,1,8.2,yes
+Monday,09:31,Change or cancel an appointment,1,0.9,no
+Monday,09:31,Book a new appointment,1,4.9,no
+Monday,09:31,Change or cancel an appointment,1,6.4,no
+Monday,09:31,Check when an appointment is,1,2.6,no
+Monday,09:33,Something else,2,2.5,no
+Monday,09:34,Ask about a letter,1,3.7,no
+Monday,09:34,Check when an appointment is,2,0.7,no
+Monday,09:34,Book a new appointment,1,6.4,yes
+Monday,09:35,Ask about a test result,1,5.9,no
+Monday,09:35,Check when an appointment is,3,3.0,no
+Monday,09:37,Book a new appointment,2,6.1,yes
+Monday,09:37,Book a new appointment,1,4.4,no
+Monday,09:37,Book a new appointment,1,6.4,no
+Monday,09:37,Change or cancel an appointment,2,1.9,no
+Monday,09:38,Book a new appointment,2,1.8,no
+Monday,09:39,Change or cancel an appointment,1,4.6,no
+Monday,09:39,Change or cancel an appointment,2,0.8,no
+Monday,09:40,Book a new appointment,1,3.6,no
+Monday,09:40,Change or cancel an appointment,3,4.9,yes
+Monday,09:41,Change or cancel an appointment,1,6.9,no
+Monday,09:43,Ask about a test result,1,2.4,no
+Monday,09:43,Something else,1,2.3,no
+Monday,09:44,Ask about a prescription,1,2.5,no
+Monday,09:45,Change or cancel an appointment,1,0.2,no
+Monday,09:45,Check when an appointment is,1,1.6,no
+Monday,09:47,Book a new appointment,2,1.2,yes
+Monday,09:47,Check when an appointment is,1,3.7,yes
+Monday,09:48,Change or cancel an appointment,1,3.2,yes
+Monday,09:48,Book a new appointment,1,1.0,no
+Monday,09:48,Ask about a test result,1,4.0,yes
+Monday,09:48,Book a new appointment,2,4.3,yes
+Monday,09:49,Ask about a letter,2,1.8,no
+Monday,09:49,Book a new appointment,3,2.4,no
+Monday,09:50,Check when an appointment is,2,7.1,yes
+Monday,09:50,Ask about a test result,2,7.0,yes
+Monday,09:51,Ask about a prescription,2,2.4,no
+Monday,09:52,Check when an appointment is,1,7.0,yes
+Monday,09:52,Ask about a prescription,1,0.2,no
+Monday,09:53,Ask about a test result,1,6.5,no
+Monday,09:54,Change or cancel an appointment,1,4.5,no
+Monday,09:54,Ask about a test result,1,5.7,no
+Monday,09:55,Ask about a prescription,1,4.1,no
+Monday,09:55,Change or cancel an appointment,3,5.7,yes
+Monday,09:55,Ask about a letter,3,5.5,no
+Monday,09:56,Change or cancel an appointment,1,1.9,no
+Monday,09:56,Book a new appointment,1,1.1,no
+Monday,09:57,Book a new appointment,1,2.0,no
+Monday,09:57,Book a new appointment,1,2.6,no
+Monday,09:58,Change or cancel an appointment,1,4.4,yes
+Monday,09:58,Change or cancel an appointment,3,1.9,no
+Monday,09:58,Book a new appointment,1,4.6,no
+Monday,09:58,Book a new appointment,1,8.3,no
+Monday,10:00,Change or cancel an appointment,2,6.0,no
+Monday,10:00,Ask about a prescription,2,1.2,no
+Monday,10:01,Ask about a prescription,1,5.0,no
+Monday,10:02,Book a new appointment,2,1.1,no
+Monday,10:03,Change or cancel an appointment,2,0.7,no
+Monday,10:03,Change or cancel an appointment,1,4.8,yes
+Monday,10:04,Ask about a prescription,3,7.1,yes
+Monday,10:04,Change or cancel an appointment,1,0.0,no
+Monday,10:04,Ask about a test result,1,6.7,yes
+Monday,10:04,Book a new appointment,1,1.0,no
+Monday,10:05,Ask about a test result,1,4.4,no
+Monday,10:06,Something else,1,7.3,yes
+Monday,10:07,Check when an appointment is,2,0.7,no
+Monday,10:07,Book a new appointment,2,2.0,no
+Monday,10:07,Ask about a letter,1,3.9,no
+Monday,10:07,Ask about a prescription,1,0.9,no
+Monday,10:07,Ask about a test result,1,1.1,no
+Monday,10:08,Check when an appointment is,1,6.2,yes
+Monday,10:08,Check when an appointment is,2,0.3,no
+Monday,10:09,Ask about a test result,2,0.2,no
+Monday,10:09,Book a new appointment,1,5.4,no
+Monday,10:11,Change or cancel an appointment,1,0.2,no
+Monday,10:11,Ask about a test result,1,2.8,no
+Monday,10:11,Book a new appointment,2,2.9,no
+Monday,10:12,Ask about a test result,1,2.7,no
+Monday,10:12,Ask about a test result,1,3.8,yes
+Monday,10:13,Change or cancel an appointment,2,0.8,no
+Monday,10:13,Change or cancel an appointment,3,3.9,yes
+Monday,10:13,Change or cancel an appointment,2,1.9,no
+Monday,10:14,Ask about a letter,3,6.5,yes
+Monday,10:14,Check when an appointment is,1,3.7,no
+Monday,10:15,Check when an appointment is,1,7.1,no
+Monday,10:15,Check when an appointment is,1,3.3,no
+Monday,10:16,Change or cancel an appointment,1,0.8,no
+Monday,10:16,Change or cancel an appointment,2,6.2,no
+Monday,10:17,Ask about a prescription,1,5.4,yes
+Monday,10:18,Book a new appointment,1,0.1,no
+Monday,10:19,Ask about a prescription,2,6.2,yes
+Monday,10:19,Check when an appointment is,4,8.2,yes
+Monday,10:19,Check when an appointment is,1,5.5,no
+Monday,10:19,Book a new appointment,1,4.8,no
+Monday,10:20,Ask about a test result,2,3.0,no
+Monday,10:20,Check when an appointment is,2,2.9,no
+Monday,10:21,Ask about a test result,2,1.6,no
+Monday,10:22,Ask about a test result,1,1.4,no
+Monday,10:22,Check when an appointment is,1,6.5,yes
+Monday,10:22,Book a new appointment,2,0.9,no
+Monday,10:22,Ask about a prescription,1,3.6,no
+Monday,10:22,Ask about a letter,1,1.2,no
+Monday,10:22,Change or cancel an appointment,3,7.1,yes
+Monday,10:22,Check when an appointment is,1,0.4,no
+Monday,10:22,Change or cancel an appointment,1,1.5,no
+Monday,10:26,Ask about a test result,1,2.6,no
+Monday,10:27,Book a new appointment,2,5.2,yes
+Monday,10:27,Something else,1,6.7,no
+Monday,10:27,Change or cancel an appointment,1,1.5,no
+Monday,10:27,Change or cancel an appointment,4,5.0,no
+Monday,10:28,Something else,3,0.0,no
+Monday,10:31,Ask about a test result,1,2.4,no
+Monday,10:31,Change or cancel an appointment,2,3.4,yes
+Monday,10:32,Ask about a prescription,1,3.4,yes
+Monday,10:32,Ask about a letter,1,0.5,no
+Monday,10:33,Something else,2,1.6,no
+Monday,10:33,Change or cancel an appointment,1,2.9,yes
+Monday,10:34,Ask about a letter,2,4.1,yes
+Monday,10:34,Change or cancel an appointment,1,6.1,no
+Monday,10:37,Something else,1,5.6,yes
+Monday,10:37,Check when an appointment is,2,5.5,yes
+Monday,10:37,Change or cancel an appointment,2,6.5,yes
+Monday,10:38,Change or cancel an appointment,2,3.4,no
+Monday,10:38,Ask about a test result,2,7.8,yes
+Monday,10:38,Book a new appointment,2,1.4,no
+Monday,10:39,Change or cancel an appointment,1,4.7,no
+Monday,10:39,Change or cancel an appointment,1,5.1,no
+Monday,10:39,Book a new appointment,1,0.5,no
+Monday,10:39,Book a new appointment,3,2.5,no
+Monday,10:40,Check when an appointment is,1,1.3,no
+Monday,10:41,Check when an appointment is,3,3.0,no
+Monday,10:42,Book a new appointment,3,4.9,yes
+Monday,10:42,Ask about a prescription,2,6.9,yes
+Monday,10:42,Ask about a test result,1,7.9,yes
+Monday,10:43,Change or cancel an appointment,1,10.2,yes
+Monday,10:43,Ask about a letter,1,2.7,no
+Monday,10:44,Change or cancel an appointment,1,0.7,no
+Monday,10:45,Ask about a test result,1,4.1,no
+Monday,10:45,Change or cancel an appointment,1,2.9,no
+Monday,10:45,Check when an appointment is,1,13.5,yes
+Monday,10:45,Something else,4,0.7,no
+Monday,10:46,Change or cancel an appointment,1,4.5,no
+Monday,10:47,Check when an appointment is,2,14.4,yes
+Monday,10:49,Change or cancel an appointment,3,1.3,no
+Monday,10:49,Check when an appointment is,1,0.5,no
+Monday,10:49,Check when an appointment is,1,8.6,no
+Monday,10:49,Ask about a test result,1,13.2,yes
+Monday,10:52,Check when an appointment is,1,9.3,no
+Monday,10:53,Change or cancel an appointment,1,3.4,no
+Monday,10:53,Something else,1,0.6,no
+Monday,10:54,Ask about a prescription,1,9.4,yes
+Monday,10:54,Ask about a test result,3,3.3,no
+Monday,10:55,Something else,3,4.9,no
+Monday,10:55,Book a new appointment,2,0.8,no
+Monday,10:56,Ask about a letter,1,10.7,yes
+Monday,10:57,Book a new appointment,2,0.6,no
+Monday,10:57,Ask about a prescription,3,3.6,no
+Monday,10:57,Ask about a test result,2,4.0,no
+Monday,10:58,Ask about a letter,2,2.1,no
+Monday,10:59,Book a new appointment,2,0.9,no
+Monday,11:00,Ask about a test result,2,2.0,no
+Monday,11:01,Check when an appointment is,1,6.2,yes
+Monday,11:02,Ask about a prescription,1,3.3,no
+Monday,11:02,Change or cancel an appointment,2,3.7,no
+Monday,11:03,Ask about a test result,2,0.2,no
+Monday,11:03,Ask about a test result,1,5.6,yes
+Monday,11:05,Ask about a letter,2,2.3,no
+Monday,11:05,Ask about a test result,4,1.7,no
+Monday,11:05,Change or cancel an appointment,2,5.0,yes
+Monday,11:06,Change or cancel an appointment,3,6.8,yes
+Monday,11:06,Ask about a prescription,1,1.2,no
+Monday,11:07,Book a new appointment,2,1.1,no
+Monday,11:07,Change or cancel an appointment,2,0.1,no
+Monday,11:07,Ask about a test result,1,4.9,no
+Monday,11:07,Ask about a test result,1,0.5,no
+Monday,11:08,Ask about a prescription,1,5.9,yes
+Monday,11:09,Check when an appointment is,2,9.0,yes
+Monday,11:09,Ask about a letter,2,0.2,no
+Monday,11:10,Book a new appointment,1,4.1,no
+Monday,11:10,Ask about a test result,1,1.7,no
+Monday,11:10,Change or cancel an appointment,2,0.3,no
+Monday,11:11,Change or cancel an appointment,1,3.8,no
+Monday,11:11,Check when an appointment is,2,6.7,yes
+Monday,11:12,Check when an appointment is,2,5.9,no
+Monday,11:12,Ask about a test result,3,3.8,no
+Monday,11:12,Change or cancel an appointment,1,2.3,no
+Monday,11:13,Ask about a test result,1,4.7,no
+Monday,11:13,Change or cancel an appointment,1,0.5,no
+Monday,11:14,Ask about a letter,1,5.2,yes
+Monday,11:14,Ask about a test result,2,6.4,yes
+Monday,11:15,Something else,4,1.8,no
+Monday,11:15,Book a new appointment,3,1.4,no
+Monday,11:15,Book a new appointment,1,5.2,no
+Monday,11:16,Check when an appointment is,2,2.2,no
+Monday,11:16,Something else,2,3.8,no
+Monday,11:16,Check when an appointment is,1,7.6,yes
+Monday,11:18,Ask about a letter,1,8.3,yes
+Monday,11:21,Something else,2,2.2,no
+Monday,11:23,Book a new appointment,3,2.5,no
+Monday,11:23,Change or cancel an appointment,4,0.1,no
+Monday,11:23,Book a new appointment,3,2.1,no
+Monday,11:23,Change or cancel an appointment,1,2.8,no
+Monday,11:27,Change or cancel an appointment,3,0.2,yes
+Monday,11:29,Book a new appointment,1,1.8,yes
+Monday,11:29,Ask about a letter,3,1.6,yes
+Monday,11:29,Change or cancel an appointment,1,3.2,yes
+Monday,11:30,Something else,1,1.1,no
+Monday,11:30,Book a new appointment,1,1.8,no
+Monday,11:30,Ask about a test result,2,1.5,no
+Monday,11:30,Ask about a prescription,4,6.7,yes
+Monday,11:30,Ask about a test result,1,7.4,no
+Monday,11:30,Change or cancel an appointment,2,0.3,no
+Monday,11:31,Change or cancel an appointment,1,4.3,no
+Monday,11:32,Ask about a test result,1,1.3,no
+Monday,11:32,Ask about a letter,3,3.0,no
+Monday,11:33,Ask about a test result,4,0.9,no
+Monday,11:34,Ask about a test result,3,6.8,yes
+Monday,11:35,Ask about a prescription,2,2.0,no
+Monday,11:35,Book a new appointment,2,2.2,no
+Monday,11:35,Ask about a test result,1,9.4,yes
+Monday,11:37,Book a new appointment,1,5.9,no
+Monday,11:37,Change or cancel an appointment,2,8.3,no
+Monday,11:39,Change or cancel an appointment,2,4.2,no
+Monday,11:40,Ask about a letter,1,6.6,yes
+Monday,11:43,Change or cancel an appointment,2,1.4,no
+Monday,11:46,Something else,3,3.7,yes
+Monday,11:47,Check when an appointment is,3,0.0,no
+Monday,11:47,Check when an appointment is,1,2.4,no
+Monday,11:47,Change or cancel an appointment,2,0.2,no
+Monday,11:47,Ask about a prescription,2,3.4,yes
+Monday,11:51,Ask about a prescription,3,1.0,no
+Monday,11:51,Check when an appointment is,1,1.8,yes
+Monday,11:52,Book a new appointment,1,0.0,no
+Monday,11:53,Change or cancel an appointment,3,0.1,yes
+Monday,11:54,Ask about a prescription,1,0.5,yes
+Monday,11:56,Check when an appointment is,1,1.2,yes
+Monday,11:56,Ask about a test result,2,0.9,no
+Monday,11:58,Book a new appointment,1,0.3,yes
+Monday,11:58,Change or cancel an appointment,1,0.0,yes
+Monday,11:59,Change or cancel an appointment,3,1.3,no
+Monday,12:00,Ask about a test result,1,1.8,yes
+Monday,12:02,Book a new appointment,1,1.7,yes
+Monday,12:03,Book a new appointment,1,2.6,yes
+Monday,12:04,Check when an appointment is,1,2.1,no
+Monday,12:05,Book a new appointment,1,1.1,no
+Monday,12:10,Something else,2,1.1,no
+Monday,12:11,Check when an appointment is,1,0.4,no
+Monday,12:11,Ask about a test result,1,1.0,yes
+Monday,12:12,Ask about a test result,2,0.9,yes
+Monday,12:12,Change or cancel an appointment,3,2.2,yes
+Monday,12:13,Check when an appointment is,1,0.7,no
+Monday,12:14,Check when an appointment is,2,0.2,no
+Monday,12:14,Ask about a test result,2,2.7,yes
+Monday,12:15,Check when an appointment is,3,0.9,no
+Monday,12:16,Ask about a test result,3,0.2,no
+Monday,12:18,Book a new appointment,3,0.0,yes
+Monday,12:20,Book a new appointment,2,1.0,yes
+Monday,12:24,Check when an appointment is,1,0.0,yes
+Monday,12:25,Book a new appointment,2,0.1,no
+Monday,12:25,Book a new appointment,2,1.5,yes
+Monday,12:27,Ask about a test result,1,0.8,no
+Monday,12:27,Book a new appointment,1,0.9,yes
+Monday,12:27,Check when an appointment is,1,3.1,yes
+Monday,12:28,Ask about a prescription,1,2.9,no
+Monday,12:31,Check when an appointment is,1,1.2,yes
+Monday,12:33,Ask about a prescription,1,1.1,yes
+Monday,12:33,Change or cancel an appointment,3,1.2,yes
+Monday,12:33,Ask about a test result,1,3.3,yes
+Monday,12:33,Check when an appointment is,1,5.0,yes
+Monday,12:33,Ask about a test result,1,1.2,no
+Monday,12:33,Check when an appointment is,2,1.0,no
+Monday,12:33,Ask about a prescription,4,5.5,yes
+Monday,12:34,Book a new appointment,3,8.1,yes
+Monday,12:35,Change or cancel an appointment,1,6.3,no
+Monday,12:37,Check when an appointment is,1,0.7,no
+Monday,12:37,Ask about a prescription,1,1.1,no
+Monday,12:38,Ask about a test result,3,5.1,yes
+Monday,12:40,Ask about a prescription,2,4.7,no
+Monday,12:42,Book a new appointment,1,3.8,no
+Monday,12:43,Change or cancel an appointment,3,3.2,yes
+Monday,12:43,Book a new appointment,1,5.1,yes
+Monday,12:43,Book a new appointment,1,3.6,no
+Monday,12:43,Book a new appointment,1,1.8,no
+Monday,12:45,Book a new appointment,1,2.7,no
+Monday,12:46,Check when an appointment is,2,0.3,no
+Monday,12:48,Check when an appointment is,1,0.6,no
+Monday,12:52,Change or cancel an appointment,1,0.0,yes
+Monday,12:55,Change or cancel an appointment,1,0.0,yes
+Monday,12:56,Check when an appointment is,3,2.2,yes
+Monday,12:57,Change or cancel an appointment,1,1.4,yes
+Monday,13:02,Change or cancel an appointment,2,0.0,yes
+Monday,13:03,Change or cancel an appointment,1,0.0,yes
+Monday,13:04,Book a new appointment,1,0.2,no
+Monday,13:10,Ask about a test result,4,0.0,yes
+Monday,13:11,Check when an appointment is,2,0.0,yes
+Monday,13:11,Change or cancel an appointment,1,0.4,yes
+Monday,13:12,Book a new appointment,1,2.1,yes
+Monday,13:14,Book a new appointment,2,0.6,yes
+Monday,13:16,Check when an appointment is,1,1.7,yes
+Monday,13:18,Book a new appointment,1,0.3,no
+Monday,13:18,Change or cancel an appointment,1,0.1,yes
+Monday,13:20,Book a new appointment,2,0.0,yes
+Monday,13:22,Ask about a prescription,2,0.0,yes
+Monday,13:22,Ask about a prescription,3,2.9,no
+Monday,13:22,Check when an appointment is,1,2.6,no
+Monday,13:22,Book a new appointment,1,0.6,no
+Monday,13:22,Book a new appointment,1,4.1,yes
+Monday,13:25,Change or cancel an appointment,1,3.3,yes
+Monday,13:26,Something else,1,0.9,no
+Monday,13:27,Change or cancel an appointment,1,1.4,yes
+Monday,13:28,Change or cancel an appointment,1,3.4,yes
+Monday,13:29,Change or cancel an appointment,1,2.2,yes
+Monday,13:29,Change or cancel an appointment,1,6.8,yes
+Monday,13:30,Book a new appointment,2,3.4,no
+Monday,13:32,Check when an appointment is,1,3.2,no
+Monday,13:34,Ask about a test result,1,0.1,no
+Monday,13:35,Book a new appointment,2,1.2,yes
+Monday,13:39,Check when an appointment is,2,1.1,yes
+Monday,13:41,Ask about a test result,1,1.0,yes
+Monday,13:42,Change or cancel an appointment,1,0.2,yes
+Monday,13:43,Change or cancel an appointment,1,2.1,yes
+Monday,13:46,Check when an appointment is,1,2.0,yes
+Monday,13:46,Ask about a test result,1,1.3,no
+Monday,13:49,Book a new appointment,1,0.0,yes
+Monday,13:49,Ask about a letter,1,0.2,yes
+Monday,13:49,Book a new appointment,1,0.4,no
+Monday,13:51,Book a new appointment,1,1.5,yes
+Monday,13:53,Ask about a test result,1,1.0,no
+Monday,13:53,Ask about a test result,1,5.5,no
+Monday,13:56,Check when an appointment is,1,1.4,no
+Monday,14:00,Ask about a letter,1,0.0,yes
+Monday,14:01,Ask about a prescription,1,0.4,yes
+Monday,14:02,Change or cancel an appointment,1,1.1,yes
+Monday,14:06,Ask about a test result,2,0.0,yes
+Monday,14:07,Check when an appointment is,2,0.0,yes
+Monday,14:08,Check when an appointment is,1,1.3,yes
+Monday,14:08,Change or cancel an appointment,1,0.4,no
+Monday,14:08,Ask about a prescription,1,0.2,no
+Monday,14:08,Ask about a test result,2,2.8,yes
+Monday,14:09,Ask about a letter,1,2.0,no
+Monday,14:09,Something else,1,1.4,no
+Monday,14:09,Book a new appointment,1,0.9,no
+Monday,14:10,Book a new appointment,1,3.9,yes
+Monday,14:11,Book a new appointment,1,3.2,no
+Monday,14:11,Book a new appointment,1,1.4,no
+Monday,14:12,Ask about a test result,2,3.3,yes
+Monday,14:12,Ask about a letter,1,0.5,no
+Monday,14:13,Something else,2,3.3,no
+Monday,14:16,Book a new appointment,1,1.6,yes
+Monday,14:16,Check when an appointment is,1,2.9,yes
+Monday,14:24,Book a new appointment,1,0.0,yes
+Monday,14:25,Change or cancel an appointment,1,0.0,yes
+Monday,14:26,Check when an appointment is,2,0.7,yes
+Monday,14:26,Ask about a test result,1,6.2,yes
+Monday,14:27,Book a new appointment,1,1.5,no
+Monday,14:28,Check when an appointment is,1,0.3,no
+Monday,14:28,Book a new appointment,2,4.2,yes
+Monday,14:28,Something else,2,4.2,no
+Monday,14:29,Check when an appointment is,2,0.0,no
+Monday,14:29,Ask about a prescription,1,4.6,no
+Monday,14:36,Ask about a test result,1,0.3,yes
+Monday,14:37,Check when an appointment is,1,0.0,yes
+Monday,14:38,Change or cancel an appointment,1,0.0,yes
+Monday,14:39,Book a new appointment,2,2.1,no
+Monday,14:39,Change or cancel an appointment,1,2.4,no
+Monday,14:40,Change or cancel an appointment,1,2.2,yes
+Monday,14:42,Ask about a prescription,2,0.0,yes
+Monday,14:45,Ask about a prescription,2,0.0,yes
+Monday,14:46,Change or cancel an appointment,1,0.1,yes
+Monday,14:47,Check when an appointment is,1,0.0,yes
+Monday,14:49,Ask about a letter,1,0.8,yes
+Monday,14:53,Change or cancel an appointment,1,0.6,yes
+Monday,14:55,Ask about a prescription,1,0.0,yes
+Monday,14:57,Book a new appointment,1,1.4,yes
+Monday,15:00,Ask about a prescription,1,0.0,yes
+Monday,15:01,Check when an appointment is,1,0.1,no
+Monday,15:02,Change or cancel an appointment,1,0.0,yes
+Monday,15:05,Change or cancel an appointment,1,0.5,yes
+Monday,15:05,Change or cancel an appointment,2,1.9,yes
+Monday,15:07,Change or cancel an appointment,1,0.2,no
+Monday,15:07,Change or cancel an appointment,1,1.4,yes
+Monday,15:08,Change or cancel an appointment,1,2.5,yes
+Monday,15:12,Change or cancel an appointment,1,0.0,yes
+Monday,15:12,Change or cancel an appointment,1,1.2,yes
+Monday,15:14,Check when an appointment is,1,0.6,no
+Monday,15:16,Change or cancel an appointment,1,3.2,yes
+Monday,15:16,Ask about a test result,1,3.2,yes
+Monday,15:16,Ask about a letter,1,2.2,no
+Monday,15:16,Change or cancel an appointment,1,6.3,yes
+Monday,15:17,Book a new appointment,2,6.8,no
+Monday,15:17,Book a new appointment,1,1.3,no
+Monday,15:18,Book a new appointment,1,2.1,no
+Monday,15:22,Change or cancel an appointment,1,4.1,no
+Monday,15:23,Change or cancel an appointment,1,4.0,yes
+Monday,15:24,Something else,3,4.7,yes
+Monday,15:27,Ask about a prescription,1,4.3,no
+Monday,15:28,Check when an appointment is,1,1.7,no
+Monday,15:30,Ask about a test result,1,1.4,yes
+Monday,15:33,Change or cancel an appointment,1,0.4,yes
+Monday,15:36,Book a new appointment,1,0.3,yes
+Monday,15:37,Ask about a prescription,1,0.0,yes
+Monday,15:38,Ask about a prescription,1,1.0,no
+Monday,15:41,Change or cancel an appointment,1,0.0,yes
+Monday,15:41,Book a new appointment,1,1.2,yes
+Monday,15:42,Check when an appointment is,1,3.0,yes
+Monday,15:42,Ask about a test result,1,3.1,yes
+Monday,15:43,Change or cancel an appointment,1,4.1,yes
+Monday,15:43,Change or cancel an appointment,1,4.6,yes
+Monday,15:44,Ask about a test result,1,5.0,no
+Monday,15:45,Check when an appointment is,1,2.7,no
+Monday,15:45,Check when an appointment is,1,0.6,no
+Monday,15:47,Something else,1,3.7,yes
+Monday,15:47,Check when an appointment is,1,2.7,no
+Monday,15:48,Change or cancel an appointment,1,3.8,yes
+Monday,15:50,Check when an appointment is,1,0.8,no
+Monday,15:51,Change or cancel an appointment,1,2.6,yes
+Monday,15:56,Change or cancel an appointment,1,0.0,yes
+Monday,15:57,Book a new appointment,1,0.0,yes
+Monday,15:58,Ask about a letter,2,1.1,no
+Monday,15:59,Change or cancel an appointment,2,0.7,yes
+Monday,16:00,Book a new appointment,3,0.5,yes
+Monday,16:02,Change or cancel an appointment,1,0.0,yes
+Monday,16:04,Book a new appointment,1,1.0,yes
+Monday,16:04,Ask about a test result,2,2.0,no
+Monday,16:06,Book a new appointment,1,1.7,yes
+Monday,16:06,Ask about a test result,1,2.1,yes
+Monday,16:07,Check when an appointment is,2,1.7,no
+Monday,16:08,Check when an appointment is,1,2.0,yes
+Monday,16:08,Check when an appointment is,2,3.4,yes
+Monday,16:09,Check when an appointment is,2,0.5,no
+Monday,16:09,Change or cancel an appointment,1,0.6,no
+Monday,16:10,Check when an appointment is,1,2.6,yes
+Monday,16:11,Something else,1,2.4,yes
+Monday,16:11,Check when an appointment is,2,7.8,yes
+Monday,16:11,Ask about a test result,1,6.9,no
+Monday,16:14,Change or cancel an appointment,1,0.4,no
+Monday,16:16,Ask about a test result,1,4.1,yes
+Monday,16:16,Book a new appointment,2,2.4,no
+Monday,16:16,Ask about a prescription,2,4.1,no
+Monday,16:18,Ask about a prescription,2,1.9,no
+Monday,16:19,Check when an appointment is,1,1.3,no
+Monday,16:19,Ask about a test result,1,1.2,yes
+Monday,16:22,Change or cancel an appointment,1,1.4,yes
+Monday,16:24,Ask about a prescription,1,0.0,yes
+Monday,16:26,Change or cancel an appointment,2,1.1,yes
+Monday,16:28,Change or cancel an appointment,1,0.8,no
+Monday,16:29,Check when an appointment is,1,0.7,yes
+Monday,16:31,Ask about a prescription,3,0.0,yes
+Monday,16:32,Book a new appointment,1,0.0,yes
+Monday,16:32,Book a new appointment,1,2.7,yes
+Monday,16:33,Change or cancel an appointment,1,1.4,no
+Monday,16:33,Change or cancel an appointment,1,0.1,no
+Monday,16:34,Ask about a letter,3,2.8,yes
+Monday,16:34,Change or cancel an appointment,1,3.2,no
+Monday,16:34,Change or cancel an appointment,1,3.3,yes
+Monday,16:35,Change or cancel an appointment,1,3.8,no
+Monday,16:37,Change or cancel an appointment,1,3.0,yes
+Monday,16:38,Check when an appointment is,2,0.1,no
+Monday,16:38,Check when an appointment is,1,2.0,no
+Monday,16:41,Check when an appointment is,1,1.6,yes
+Monday,16:44,Book a new appointment,1,0.0,yes
+Monday,16:45,Change or cancel an appointment,1,0.6,yes
+Monday,16:46,Change or cancel an appointment,2,0.8,no
+Monday,16:48,Change or cancel an appointment,1,0.0,yes
+Monday,16:48,Ask about a test result,3,0.0,yes
+Monday,16:48,Change or cancel an appointment,2,1.0,yes
+Monday,16:49,Check when an appointment is,1,1.9,yes
+Monday,16:49,Ask about a test result,1,0.8,no
+Monday,16:50,Change or cancel an appointment,1,1.7,yes
+Monday,16:52,Change or cancel an appointment,2,0.6,yes
+Monday,16:54,Check when an appointment is,1,1.2,yes
+Monday,16:55,Ask about a test result,1,2.5,yes
+Monday,16:55,Check when an appointment is,1,2.8,yes
+Monday,16:56,Check when an appointment is,3,5.1,yes
+Tuesday,08:30,Check when an appointment is,1,0.0,yes
+Tuesday,08:34,Check when an appointment is,1,0.0,yes
+Tuesday,08:36,Book a new appointment,1,0.0,yes
+Tuesday,08:37,Change or cancel an appointment,1,0.0,yes
+Tuesday,08:37,Change or cancel an appointment,1,2.3,yes
+Tuesday,08:37,Change or cancel an appointment,1,3.6,yes
+Tuesday,08:38,Change or cancel an appointment,1,1.8,no
+Tuesday,08:38,Book a new appointment,1,0.4,no
+Tuesday,08:41,Change or cancel an appointment,1,1.0,yes
+Tuesday,08:41,Ask about a test result,1,0.1,no
+Tuesday,08:41,Change or cancel an appointment,1,4.9,yes
+Tuesday,08:42,Check when an appointment is,1,5.6,yes
+Tuesday,08:43,Book a new appointment,1,2.8,no
+Tuesday,08:43,Change or cancel an appointment,1,7.6,yes
+Tuesday,08:44,Check when an appointment is,1,0.8,no
+Tuesday,08:47,Book a new appointment,1,3.9,yes
+Tuesday,08:47,Book a new appointment,1,5.2,no
+Tuesday,08:50,Ask about a prescription,1,3.4,yes
+Tuesday,08:52,Ask about a test result,1,2.6,no
+Tuesday,08:53,Change or cancel an appointment,1,0.7,no
+Tuesday,08:53,Check when an appointment is,2,2.1,yes
+Tuesday,08:55,Ask about a prescription,1,2.6,no
+Tuesday,08:55,Book a new appointment,1,1.5,no
+Tuesday,08:56,Book a new appointment,1,2.1,yes
+Tuesday,08:56,Change or cancel an appointment,1,1.2,no
+Tuesday,08:56,Check when an appointment is,1,0.4,no
+Tuesday,08:56,Book a new appointment,1,2.0,yes
+Tuesday,08:56,Ask about a test result,1,0.4,no
+Tuesday,08:57,Ask about a test result,1,2.0,yes
+Tuesday,08:58,Change or cancel an appointment,1,2.5,yes
+Tuesday,08:58,Ask about a prescription,1,3.0,no
+Tuesday,09:00,Ask about a prescription,1,2.4,yes
+Tuesday,09:01,Book a new appointment,1,3.0,yes
+Tuesday,09:01,Ask about a test result,1,3.1,no
+Tuesday,09:02,Book a new appointment,1,1.0,no
+Tuesday,09:03,Ask about a letter,1,1.8,yes
+Tuesday,09:05,Change or cancel an appointment,2,1.3,yes
+Tuesday,09:09,Change or cancel an appointment,1,0.0,yes
+Tuesday,09:10,Check when an appointment is,1,0.8,no
+Tuesday,09:10,Book a new appointment,1,0.4,yes
+Tuesday,09:11,Book a new appointment,2,2.0,yes
+Tuesday,09:11,Change or cancel an appointment,1,1.8,yes
+Tuesday,09:13,Ask about a test result,1,1.2,yes
+Tuesday,09:15,Change or cancel an appointment,1,1.8,yes
+Tuesday,09:15,Ask about a test result,1,3.2,yes
+Tuesday,09:16,Ask about a test result,1,0.2,no
+Tuesday,09:17,Check when an appointment is,1,0.1,no
+Tuesday,09:20,Something else,1,2.0,yes
+Tuesday,09:21,Book a new appointment,1,2.8,yes
+Tuesday,09:21,Ask about a test result,2,0.9,no
+Tuesday,09:21,Ask about a prescription,2,0.0,no
+Tuesday,09:22,Ask about a test result,1,2.3,no
+Tuesday,09:22,Change or cancel an appointment,1,0.9,no
+Tuesday,09:23,Change or cancel an appointment,1,2.5,yes
+Tuesday,09:23,Book a new appointment,2,1.7,no
+Tuesday,09:23,Ask about a test result,1,4.3,no
+Tuesday,09:24,Ask about a letter,1,0.4,no
+Tuesday,09:25,Book a new appointment,1,1.3,no
+Tuesday,09:25,Ask about a letter,1,0.8,no
+Tuesday,09:26,Ask about a prescription,2,0.3,no
+Tuesday,09:27,Check when an appointment is,2,0.1,no
+Tuesday,09:28,Change or cancel an appointment,1,0.0,yes
+Tuesday,09:28,Ask about a test result,2,0.0,yes
+Tuesday,09:29,Ask about a prescription,1,0.7,no
+Tuesday,09:30,Ask about a prescription,1,2.3,yes
+Tuesday,09:30,Book a new appointment,1,2.8,no
+Tuesday,09:31,Check when an appointment is,1,1.4,no
+Tuesday,09:36,Ask about a test result,1,0.0,yes
+Tuesday,09:36,Change or cancel an appointment,1,0.0,yes
+Tuesday,09:36,Book a new appointment,1,0.3,no
+Tuesday,09:36,Book a new appointment,1,2.9,yes
+Tuesday,09:38,Book a new appointment,1,2.1,no
+Tuesday,09:38,Change or cancel an appointment,1,0.8,no
+Tuesday,09:39,Change or cancel an appointment,1,0.4,no
+Tuesday,09:39,Change or cancel an appointment,1,1.1,yes
+Tuesday,09:41,Ask about a prescription,3,0.7,yes
+Tuesday,09:41,Ask about a prescription,1,2.0,yes
+Tuesday,09:42,Book a new appointment,2,0.9,no
+Tuesday,09:42,Change or cancel an appointment,1,2.5,yes
+Tuesday,09:43,Change or cancel an appointment,1,4.8,yes
+Tuesday,09:44,Ask about a test result,3,1.1,no
+Tuesday,09:44,Ask about a test result,2,4.5,yes
+Tuesday,09:44,Check when an appointment is,2,4.9,no
+Tuesday,09:44,Change or cancel an appointment,1,0.6,no
+Tuesday,09:45,Book a new appointment,1,0.1,no
+Tuesday,09:46,Book a new appointment,1,4.5,yes
+Tuesday,09:48,Ask about a prescription,1,3.7,no
+Tuesday,09:48,Ask about a prescription,1,0.6,no
+Tuesday,09:48,Something else,1,4.1,yes
+Tuesday,09:50,Ask about a prescription,1,3.4,no
+Tuesday,09:51,Check when an appointment is,1,2.3,no
+Tuesday,09:51,Change or cancel an appointment,2,0.3,no
+Tuesday,09:52,Change or cancel an appointment,1,4.2,yes
+Tuesday,09:52,Ask about a letter,1,3.5,no
+Tuesday,09:53,Change or cancel an appointment,1,5.4,yes
+Tuesday,09:53,Ask about a prescription,3,1.0,no
+Tuesday,09:55,Book a new appointment,1,5.0,yes
+Tuesday,09:55,Change or cancel an appointment,1,7.1,yes
+Tuesday,09:55,Ask about a test result,1,6.7,no
+Tuesday,09:56,Change or cancel an appointment,1,8.3,yes
+Tuesday,09:56,Check when an appointment is,1,2.3,no
+Tuesday,09:57,Change or cancel an appointment,1,1.1,no
+Tuesday,09:59,Ask about a prescription,2,2.1,no
+Tuesday,10:02,Ask about a test result,4,3.0,yes
+Tuesday,10:02,Book a new appointment,2,1.7,no
+Tuesday,10:02,Check when an appointment is,1,4.7,no
+Tuesday,10:03,Change or cancel an appointment,2,0.5,no
+Tuesday,10:03,Book a new appointment,1,1.7,no
+Tuesday,10:04,Ask about a letter,1,0.6,no
+Tuesday,10:04,Book a new appointment,3,0.9,no
+Tuesday,10:05,Change or cancel an appointment,1,0.7,no
+Tuesday,10:06,Something else,1,0.0,no
+Tuesday,10:07,Ask about a test result,2,1.4,yes
+Tuesday,10:07,Check when an appointment is,3,1.9,yes
+Tuesday,10:08,Check when an appointment is,2,3.1,yes
+Tuesday,10:08,Book a new appointment,2,2.4,no
+Tuesday,10:10,Check when an appointment is,1,2.0,yes
+Tuesday,10:10,Change or cancel an appointment,1,2.3,yes
+Tuesday,10:11,Change or cancel an appointment,1,1.3,no
+Tuesday,10:11,Book a new appointment,1,3.4,yes
+Tuesday,10:12,Ask about a prescription,2,2.4,no
+Tuesday,10:12,Ask about a test result,2,2.5,no
+Tuesday,10:16,Check when an appointment is,1,0.0,yes
+Tuesday,10:17,Ask about a prescription,1,1.0,yes
+Tuesday,10:18,Change or cancel an appointment,1,1.7,yes
+Tuesday,10:19,Change or cancel an appointment,1,1.4,yes
+Tuesday,10:19,Book a new appointment,2,3.3,yes
+Tuesday,10:19,Ask about a letter,2,3.7,no
+Tuesday,10:22,Change or cancel an appointment,1,1.5,yes
+Tuesday,10:23,Book a new appointment,1,2.7,yes
+Tuesday,10:23,Ask about a test result,2,6.9,yes
+Tuesday,10:23,Book a new appointment,2,1.2,no
+Tuesday,10:24,Ask about a test result,1,2.0,no
+Tuesday,10:24,Book a new appointment,3,0.8,no
+Tuesday,10:24,Ask about a prescription,3,2.6,no
+Tuesday,10:24,Check when an appointment is,1,2.0,no
+Tuesday,10:25,Book a new appointment,1,6.0,yes
+Tuesday,10:27,Book a new appointment,1,2.8,no
+Tuesday,10:27,Change or cancel an appointment,2,0.9,no
+Tuesday,10:27,Change or cancel an appointment,1,8.2,yes
+Tuesday,10:27,Change or cancel an appointment,1,7.9,yes
+Tuesday,10:27,Ask about a prescription,4,0.8,no
+Tuesday,10:28,Check when an appointment is,2,1.2,no
+Tuesday,10:28,Ask about a prescription,2,3.3,no
+Tuesday,10:29,Something else,1,7.1,no
+Tuesday,10:30,Check when an appointment is,2,7.7,yes
+Tuesday,10:30,Check when an appointment is,1,7.4,yes
+Tuesday,10:33,Ask about a letter,1,0.5,no
+Tuesday,10:33,Book a new appointment,1,3.1,no
+Tuesday,10:33,Change or cancel an appointment,1,6.1,yes
+Tuesday,10:35,Change or cancel an appointment,3,0.5,no
+Tuesday,10:36,Check when an appointment is,3,4.4,yes
+Tuesday,10:36,Change or cancel an appointment,1,5.8,yes
+Tuesday,10:36,Book a new appointment,2,6.9,yes
+Tuesday,10:37,Change or cancel an appointment,1,0.0,no
+Tuesday,10:37,Check when an appointment is,1,1.9,no
+Tuesday,10:39,Check when an appointment is,1,0.7,no
+Tuesday,10:40,Check when an appointment is,1,2.9,no
+Tuesday,10:42,Book a new appointment,3,3.5,yes
+Tuesday,10:44,Book a new appointment,1,4.6,yes
+Tuesday,10:45,Check when an appointment is,1,5.9,yes
+Tuesday,10:45,Change or cancel an appointment,1,3.6,no
+Tuesday,10:46,Change or cancel an appointment,1,3.8,no
+Tuesday,10:46,Book a new appointment,4,0.5,no
+Tuesday,10:48,Something else,1,4.3,yes
+Tuesday,10:48,Change or cancel an appointment,1,4.6,yes
+Tuesday,10:49,Ask about a test result,1,7.7,yes
+Tuesday,10:50,Change or cancel an appointment,2,0.1,no
+Tuesday,10:51,Check when an appointment is,1,5.4,yes
+Tuesday,10:51,Ask about a test result,1,0.2,no
+Tuesday,10:53,Check when an appointment is,2,3.1,no
+Tuesday,10:53,Check when an appointment is,1,5.6,yes
+Tuesday,10:53,Check when an appointment is,1,3.0,no
+Tuesday,10:54,Book a new appointment,3,2.3,no
+Tuesday,10:55,Book a new appointment,1,1.5,no
+Tuesday,10:56,Ask about a letter,1,2.4,no
+Tuesday,10:56,Check when an appointment is,1,2.5,no
+Tuesday,10:56,Change or cancel an appointment,1,4.7,yes
+Tuesday,10:57,Change or cancel an appointment,1,6.3,yes
+Tuesday,10:59,Ask about a prescription,1,1.7,no
+Tuesday,11:00,Change or cancel an appointment,1,3.4,no
+Tuesday,11:02,Check when an appointment is,2,2.5,yes
+Tuesday,11:02,Ask about a test result,2,3.6,yes
+Tuesday,11:04,Ask about a letter,2,1.5,no
+Tuesday,11:04,Ask about a test result,1,2.6,no
+Tuesday,11:04,Book a new appointment,2,2.0,no
+Tuesday,11:06,Change or cancel an appointment,1,2.6,yes
+Tuesday,11:07,Change or cancel an appointment,1,2.0,yes
+Tuesday,11:07,Book a new appointment,1,4.2,yes
+Tuesday,11:08,Book a new appointment,1,1.9,no
+Tuesday,11:09,Ask about a test result,1,2.8,yes
+Tuesday,11:09,Ask about a letter,3,1.2,no
+Tuesday,11:09,Change or cancel an appointment,4,5.9,yes
+Tuesday,11:11,Ask about a test result,1,2.0,no
+Tuesday,11:12,Change or cancel an appointment,3,4.3,no
+Tuesday,11:15,Book a new appointment,1,1.2,no
+Tuesday,11:15,Book a new appointment,1,2.0,yes
+Tuesday,11:18,Check when an appointment is,2,0.1,no
+Tuesday,11:18,Ask about a test result,1,0.8,no
+Tuesday,11:20,Change or cancel an appointment,1,0.0,yes
+Tuesday,11:21,Check when an appointment is,2,0.0,yes
+Tuesday,11:22,Book a new appointment,2,1.2,yes
+Tuesday,11:22,Book a new appointment,2,0.6,no
+Tuesday,11:24,Change or cancel an appointment,1,0.5,yes
+Tuesday,11:25,Ask about a test result,2,1.0,yes
+Tuesday,11:27,Ask about a letter,4,0.9,yes
+Tuesday,11:27,Ask about a test result,1,0.9,no
+Tuesday,11:29,Check when an appointment is,2,1.6,yes
+Tuesday,11:31,Change or cancel an appointment,1,0.8,yes
+Tuesday,11:31,Book a new appointment,1,0.6,yes
+Tuesday,11:33,Change or cancel an appointment,2,2.5,yes
+Tuesday,11:35,Change or cancel an appointment,1,2.6,yes
+Tuesday,11:35,Check when an appointment is,1,0.7,no
+Tuesday,11:35,Ask about a test result,2,1.1,no
+Tuesday,11:35,Ask about a prescription,1,2.7,no
+Tuesday,11:35,Book a new appointment,1,1.3,no
+Tuesday,11:38,Change or cancel an appointment,2,0.2,yes
+Tuesday,11:39,Ask about a prescription,2,0.0,yes
+Tuesday,11:42,Book a new appointment,3,0.0,yes
+Tuesday,11:44,Ask about a letter,3,0.0,yes
+Tuesday,11:44,Change or cancel an appointment,2,0.9,no
+Tuesday,11:48,Ask about a prescription,2,0.0,yes
+Tuesday,11:48,Check when an appointment is,1,0.0,yes
+Tuesday,11:49,Ask about a letter,2,0.6,yes
+Tuesday,11:49,Change or cancel an appointment,4,1.9,no
+Tuesday,11:50,Change or cancel an appointment,1,1.5,yes
+Tuesday,11:52,Ask about a test result,1,0.0,yes
+Tuesday,11:53,Book a new appointment,1,2.0,yes
+Tuesday,11:54,Check when an appointment is,1,1.2,yes
+Tuesday,11:57,Ask about a prescription,1,0.0,yes
+Tuesday,11:58,Book a new appointment,1,1.3,no
+Tuesday,11:59,Something else,1,1.0,yes
+Tuesday,11:59,Ask about a test result,2,1.0,no
+Tuesday,12:01,Book a new appointment,3,0.0,yes
+Tuesday,12:03,Change or cancel an appointment,1,0.0,yes
+Tuesday,12:03,Ask about a letter,1,1.0,no
+Tuesday,12:05,Change or cancel an appointment,1,0.6,no
+Tuesday,12:05,Book a new appointment,1,0.3,yes
+Tuesday,12:06,Ask about a test result,3,1.0,yes
+Tuesday,12:09,Change or cancel an appointment,1,1.1,yes
+Tuesday,12:12,Change or cancel an appointment,1,0.0,yes
+Tuesday,12:15,Change or cancel an appointment,3,0.0,yes
+Tuesday,12:16,Change or cancel an appointment,1,0.0,yes
+Tuesday,12:20,Book a new appointment,1,0.0,yes
+Tuesday,12:22,Change or cancel an appointment,1,0.0,yes
+Tuesday,12:24,Ask about a prescription,1,0.4,yes
+Tuesday,12:25,Book a new appointment,1,1.1,yes
+Tuesday,12:25,Change or cancel an appointment,1,2.6,yes
+Tuesday,12:27,Ask about a letter,2,2.7,yes
+Tuesday,12:28,Change or cancel an appointment,1,0.6,no
+Tuesday,12:28,Book a new appointment,1,2.7,yes
+Tuesday,12:32,Check when an appointment is,2,0.1,yes
+Tuesday,12:33,Book a new appointment,1,0.0,yes
+Tuesday,12:36,Check when an appointment is,1,0.0,yes
+Tuesday,12:42,Check when an appointment is,1,0.0,yes
+Tuesday,12:42,Change or cancel an appointment,2,0.0,yes
+Tuesday,12:42,Check when an appointment is,1,1.0,yes
+Tuesday,12:47,Ask about a letter,1,0.0,yes
+Tuesday,12:49,Book a new appointment,1,0.0,yes
+Tuesday,12:50,Ask about a prescription,1,0.0,yes
+Tuesday,12:50,Book a new appointment,1,3.6,yes
+Tuesday,12:54,Book a new appointment,1,0.4,no
+Tuesday,12:56,Book a new appointment,1,0.5,yes
+Tuesday,12:58,Book a new appointment,1,0.5,yes
+Tuesday,13:01,Something else,1,3.9,yes
+Tuesday,13:03,Ask about a test result,1,4.1,yes
+Tuesday,13:03,Change or cancel an appointment,2,4.4,no
+Tuesday,13:04,Change or cancel an appointment,1,4.7,no
+Tuesday,13:05,Change or cancel an appointment,1,3.1,no
+Tuesday,13:06,Book a new appointment,1,1.6,no
+Tuesday,13:10,Ask about a letter,1,0.0,yes
+Tuesday,13:13,Change or cancel an appointment,1,0.1,no
+Tuesday,13:17,Book a new appointment,1,0.0,yes
+Tuesday,13:19,Check when an appointment is,1,0.0,yes
+Tuesday,13:23,Check when an appointment is,1,0.0,yes
+Tuesday,13:24,Change or cancel an appointment,2,0.0,yes
+Tuesday,13:24,Change or cancel an appointment,1,0.8,yes
+Tuesday,13:26,Change or cancel an appointment,1,2.1,yes
+Tuesday,13:28,Change or cancel an appointment,1,1.6,yes
+Tuesday,13:34,Change or cancel an appointment,1,0.0,yes
+Tuesday,13:36,Book a new appointment,1,0.0,yes
+Tuesday,13:37,Check when an appointment is,1,2.4,no
+Tuesday,13:39,Ask about a test result,1,0.3,yes
+Tuesday,13:45,Book a new appointment,1,0.0,yes
+Tuesday,13:48,Ask about a letter,1,0.0,yes
+Tuesday,13:49,Check when an appointment is,1,5.1,no
+Tuesday,13:50,Ask about a prescription,1,1.6,no
+Tuesday,13:51,Check when an appointment is,1,0.5,no
+Tuesday,13:52,Change or cancel an appointment,3,0.9,no
+Tuesday,13:52,Book a new appointment,1,2.2,yes
+Tuesday,13:55,Ask about a test result,1,0.5,no
+Tuesday,13:55,Book a new appointment,2,1.6,no
+Tuesday,13:55,Check when an appointment is,2,1.8,yes
+Tuesday,13:56,Check when an appointment is,1,2.6,yes
+Tuesday,14:05,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:06,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:06,Check when an appointment is,1,0.7,yes
+Tuesday,14:08,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:13,Check when an appointment is,1,0.0,yes
+Tuesday,14:15,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:16,Ask about a prescription,2,0.0,yes
+Tuesday,14:17,Ask about a prescription,1,1.8,yes
+Tuesday,14:19,Check when an appointment is,2,2.8,yes
+Tuesday,14:22,Check when an appointment is,1,0.0,yes
+Tuesday,14:23,Check when an appointment is,2,0.0,yes
+Tuesday,14:26,Check when an appointment is,1,0.0,yes
+Tuesday,14:27,Ask about a test result,2,0.0,yes
+Tuesday,14:27,Ask about a test result,1,1.5,yes
+Tuesday,14:31,Book a new appointment,1,0.0,yes
+Tuesday,14:31,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:33,Change or cancel an appointment,1,2.2,no
+Tuesday,14:34,Book a new appointment,1,0.2,no
+Tuesday,14:36,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:37,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:37,Book a new appointment,1,2.1,no
+Tuesday,14:40,Book a new appointment,3,0.0,yes
+Tuesday,14:40,Book a new appointment,1,1.6,no
+Tuesday,14:42,Change or cancel an appointment,1,0.6,yes
+Tuesday,14:46,Book a new appointment,1,0.6,yes
+Tuesday,14:46,Book a new appointment,1,0.4,no
+Tuesday,14:48,Book a new appointment,2,0.2,yes
+Tuesday,14:51,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:55,Change or cancel an appointment,1,0.0,yes
+Tuesday,14:56,Change or cancel an appointment,1,0.0,no
+Tuesday,14:58,Ask about a prescription,1,0.0,yes
+Tuesday,14:58,Book a new appointment,2,1.3,yes
+Tuesday,14:58,Change or cancel an appointment,1,1.0,no
+Tuesday,14:59,Check when an appointment is,1,0.0,no
+Tuesday,15:03,Ask about a test result,1,0.0,yes
+Tuesday,15:03,Change or cancel an appointment,1,1.2,yes
+Tuesday,15:04,Ask about a test result,1,1.3,yes
+Tuesday,15:09,Change or cancel an appointment,2,0.0,yes
+Tuesday,15:13,Book a new appointment,1,0.0,yes
+Tuesday,15:14,Change or cancel an appointment,2,0.0,yes
+Tuesday,15:17,Check when an appointment is,1,0.0,yes
+Tuesday,15:19,Check when an appointment is,2,0.0,yes
+Tuesday,15:21,Ask about a test result,1,0.0,yes
+Tuesday,15:22,Check when an appointment is,1,0.0,yes
+Tuesday,15:24,Change or cancel an appointment,1,0.0,yes
+Tuesday,15:25,Check when an appointment is,1,1.5,yes
+Tuesday,15:26,Change or cancel an appointment,2,1.7,no
+Tuesday,15:27,Change or cancel an appointment,1,1.8,yes
+Tuesday,15:30,Change or cancel an appointment,1,0.0,yes
+Tuesday,15:31,Book a new appointment,2,0.5,yes
+Tuesday,15:32,Check when an appointment is,1,0.8,yes
+Tuesday,15:40,Ask about a prescription,1,0.0,yes
+Tuesday,15:41,Change or cancel an appointment,1,0.2,yes
+Tuesday,15:46,Book a new appointment,2,0.0,yes
+Tuesday,15:47,Book a new appointment,1,0.0,yes
+Tuesday,15:48,Something else,1,2.1,yes
+Tuesday,15:50,Ask about a prescription,1,0.8,yes
+Tuesday,15:51,Ask about a letter,1,1.8,yes
+Tuesday,15:53,Book a new appointment,1,0.6,yes
+Tuesday,15:54,Book a new appointment,1,0.2,yes
+Tuesday,15:59,Book a new appointment,1,0.0,yes
+Tuesday,16:00,Change or cancel an appointment,1,0.5,no
+Tuesday,16:00,Something else,1,1.0,yes
+Tuesday,16:02,Book a new appointment,1,1.2,no
+Tuesday,16:03,Change or cancel an appointment,1,2.4,no
+Tuesday,16:09,Ask about a test result,1,0.0,yes
+Tuesday,16:14,Book a new appointment,1,0.0,yes
+Tuesday,16:17,Book a new appointment,1,0.0,yes
+Tuesday,16:21,Ask about a test result,1,0.0,yes
+Tuesday,16:22,Something else,1,0.0,yes
+Tuesday,16:22,Change or cancel an appointment,3,1.4,yes
+Tuesday,16:23,Change or cancel an appointment,2,3.2,yes
+Tuesday,16:24,Change or cancel an appointment,1,3.9,no
+Tuesday,16:24,Something else,1,0.7,no
+Tuesday,16:31,Check when an appointment is,1,0.0,yes
+Tuesday,16:32,Change or cancel an appointment,1,0.0,yes
+Tuesday,16:33,Check when an appointment is,1,0.0,no
+Tuesday,16:33,Check when an appointment is,1,0.9,yes
+Tuesday,16:39,Ask about a prescription,1,0.0,yes
+Tuesday,16:46,Book a new appointment,1,0.0,yes
+Tuesday,16:48,Change or cancel an appointment,1,0.0,yes
+Tuesday,16:49,Ask about a test result,1,1.2,no
+Tuesday,16:55,Book a new appointment,1,0.0,yes
+Wednesday,08:30,Ask about a test result,1,0.0,yes
+Wednesday,08:30,Check when an appointment is,1,0.0,yes
+Wednesday,08:31,Book a new appointment,1,1.0,yes
+Wednesday,08:31,Change or cancel an appointment,1,1.3,no
+Wednesday,08:32,Change or cancel an appointment,1,2.2,yes
+Wednesday,08:33,Change or cancel an appointment,1,2.5,yes
+Wednesday,08:34,Ask about a letter,1,0.0,no
+Wednesday,08:36,Change or cancel an appointment,1,0.8,yes
+Wednesday,08:36,Change or cancel an appointment,1,1.9,yes
+Wednesday,08:38,Ask about a test result,1,2.4,yes
+Wednesday,08:38,Check when an appointment is,1,2.4,yes
+Wednesday,08:38,Book a new appointment,1,4.1,yes
+Wednesday,08:39,Change or cancel an appointment,1,2.6,no
+Wednesday,08:41,Change or cancel an appointment,1,4.2,yes
+Wednesday,08:42,Ask about a test result,1,7.7,yes
+Wednesday,08:43,Change or cancel an appointment,1,8.0,yes
+Wednesday,08:43,Change or cancel an appointment,1,5.2,no
+Wednesday,08:45,Ask about a test result,1,9.6,yes
+Wednesday,08:47,Change or cancel an appointment,1,3.3,no
+Wednesday,08:48,Ask about a letter,1,0.4,no
+Wednesday,08:49,Change or cancel an appointment,1,3.3,no
+Wednesday,08:50,Book a new appointment,1,5.1,yes
+Wednesday,08:52,Book a new appointment,1,0.7,no
+Wednesday,08:54,Book a new appointment,1,3.3,yes
+Wednesday,08:56,Ask about a test result,1,1.1,no
+Wednesday,08:56,Change or cancel an appointment,1,5.5,yes
+Wednesday,09:00,Book a new appointment,1,0.2,no
+Wednesday,09:02,Change or cancel an appointment,1,0.4,yes
+Wednesday,09:03,Change or cancel an appointment,1,2.7,yes
+Wednesday,09:03,Check when an appointment is,1,2.4,no
+Wednesday,09:04,Change or cancel an appointment,1,3.3,yes
+Wednesday,09:06,Ask about a letter,2,0.3,no
+Wednesday,09:06,Book a new appointment,1,2.9,no
+Wednesday,09:07,Change or cancel an appointment,1,4.5,no
+Wednesday,09:08,Book a new appointment,1,0.5,no
+Wednesday,09:10,Change or cancel an appointment,1,1.1,yes
+Wednesday,09:12,Book a new appointment,1,0.3,no
+Wednesday,09:12,Ask about a prescription,1,0.5,yes
+Wednesday,09:13,Change or cancel an appointment,1,2.5,yes
+Wednesday,09:14,Book a new appointment,1,1.8,no
+Wednesday,09:15,Check when an appointment is,1,4.9,yes
+Wednesday,09:15,Change or cancel an appointment,1,6.0,no
+Wednesday,09:16,Change or cancel an appointment,1,4.3,no
+Wednesday,09:16,Ask about a prescription,1,4.4,no
+Wednesday,09:16,Book a new appointment,2,1.5,no
+Wednesday,09:16,Check when an appointment is,1,1.9,no
+Wednesday,09:16,Book a new appointment,1,6.0,yes
+Wednesday,09:18,Check when an appointment is,1,4.9,yes
+Wednesday,09:19,Ask about a prescription,1,1.9,no
+Wednesday,09:19,Change or cancel an appointment,1,1.8,no
+Wednesday,09:21,Book a new appointment,2,3.3,no
+Wednesday,09:22,Book a new appointment,1,3.2,yes
+Wednesday,09:22,Book a new appointment,1,2.5,yes
+Wednesday,09:24,Ask about a test result,1,4.7,yes
+Wednesday,09:26,Change or cancel an appointment,1,4.5,yes
+Wednesday,09:26,Book a new appointment,2,3.2,no
+Wednesday,09:26,Change or cancel an appointment,2,0.1,no
+Wednesday,09:27,Check when an appointment is,1,1.3,no
+Wednesday,09:27,Check when an appointment is,2,0.5,no
+Wednesday,09:28,Check when an appointment is,1,0.1,no
+Wednesday,09:31,Book a new appointment,2,1.1,no
+Wednesday,09:32,Book a new appointment,1,0.6,yes
+Wednesday,09:32,Book a new appointment,2,1.6,yes
+Wednesday,09:32,Change or cancel an appointment,1,2.0,no
+Wednesday,09:34,Book a new appointment,1,1.1,yes
+Wednesday,09:34,Book a new appointment,1,3.5,no
+Wednesday,09:34,Change or cancel an appointment,3,0.3,no
+Wednesday,09:34,Ask about a test result,1,3.9,no
+Wednesday,09:35,Change or cancel an appointment,1,3.6,yes
+Wednesday,09:36,Check when an appointment is,1,0.0,no
+Wednesday,09:37,Change or cancel an appointment,1,5.2,yes
+Wednesday,09:39,Check when an appointment is,1,3.4,yes
+Wednesday,09:39,Check when an appointment is,1,3.1,no
+Wednesday,09:40,Change or cancel an appointment,2,1.7,no
+Wednesday,09:41,Ask about a letter,1,1.7,no
+Wednesday,09:41,Ask about a prescription,2,2.4,no
+Wednesday,09:41,Change or cancel an appointment,1,2.4,no
+Wednesday,09:41,Ask about a letter,1,1.6,no
+Wednesday,09:42,Change or cancel an appointment,1,1.8,no
+Wednesday,09:43,Ask about a test result,2,1.9,yes
+Wednesday,09:43,Change or cancel an appointment,1,3.3,yes
+Wednesday,09:43,Change or cancel an appointment,2,4.4,yes
+Wednesday,09:44,Check when an appointment is,3,3.5,yes
+Wednesday,09:48,Change or cancel an appointment,1,0.0,no
+Wednesday,09:50,Change or cancel an appointment,1,0.0,yes
+Wednesday,09:51,Ask about a prescription,1,2.6,yes
+Wednesday,09:53,Ask about a prescription,1,2.7,yes
+Wednesday,09:53,Ask about a letter,1,3.5,yes
+Wednesday,09:54,Book a new appointment,3,2.9,no
+Wednesday,09:55,Book a new appointment,2,2.7,yes
+Wednesday,09:55,Check when an appointment is,1,4.5,yes
+Wednesday,09:56,Change or cancel an appointment,2,1.6,no
+Wednesday,09:58,Change or cancel an appointment,2,4.0,yes
+Wednesday,09:59,Book a new appointment,2,0.3,no
+Wednesday,09:59,Change or cancel an appointment,1,2.7,no
+Wednesday,10:00,Change or cancel an appointment,1,0.3,no
+Wednesday,10:00,Change or cancel an appointment,1,2.3,no
+Wednesday,10:01,Change or cancel an appointment,2,1.9,no
+Wednesday,10:02,Check when an appointment is,1,1.5,yes
+Wednesday,10:03,Ask about a test result,1,1.5,yes
+Wednesday,10:03,Change or cancel an appointment,1,3.6,yes
+Wednesday,10:03,Something else,1,3.5,no
+Wednesday,10:06,Change or cancel an appointment,1,4.2,yes
+Wednesday,10:07,Change or cancel an appointment,1,3.7,yes
+Wednesday,10:10,Book a new appointment,3,2.0,no
+Wednesday,10:12,Change or cancel an appointment,1,0.2,no
+Wednesday,10:12,Check when an appointment is,1,1.0,yes
+Wednesday,10:14,Check when an appointment is,1,0.0,yes
+Wednesday,10:16,Book a new appointment,1,0.0,yes
+Wednesday,10:16,Ask about a prescription,1,0.0,yes
+Wednesday,10:17,Book a new appointment,3,2.1,yes
+Wednesday,10:21,Change or cancel an appointment,1,1.8,yes
+Wednesday,10:22,Book a new appointment,3,3.3,no
+Wednesday,10:22,Ask about a test result,1,3.2,no
+Wednesday,10:24,Change or cancel an appointment,1,3.1,yes
+Wednesday,10:26,Check when an appointment is,1,2.2,no
+Wednesday,10:26,Change or cancel an appointment,1,4.6,yes
+Wednesday,10:28,Ask about a prescription,1,5.0,yes
+Wednesday,10:28,Check when an appointment is,1,1.6,no
+Wednesday,10:29,Ask about a test result,1,0.5,no
+Wednesday,10:29,Change or cancel an appointment,1,2.6,no
+Wednesday,10:29,Book a new appointment,1,1.4,no
+Wednesday,10:29,Change or cancel an appointment,1,2.7,no
+Wednesday,10:29,Check when an appointment is,1,1.4,no
+Wednesday,10:30,Book a new appointment,1,5.3,yes
+Wednesday,10:31,Change or cancel an appointment,1,0.7,no
+Wednesday,10:33,Check when an appointment is,2,1.3,no
+Wednesday,10:36,Book a new appointment,1,0.0,yes
+Wednesday,10:36,Change or cancel an appointment,2,3.6,yes
+Wednesday,10:43,Ask about a prescription,1,0.0,yes
+Wednesday,10:46,Change or cancel an appointment,2,0.0,yes
+Wednesday,10:49,Change or cancel an appointment,1,0.0,yes
+Wednesday,10:50,Change or cancel an appointment,2,0.0,yes
+Wednesday,10:50,Check when an appointment is,1,1.3,yes
+Wednesday,10:51,Change or cancel an appointment,2,3.7,yes
+Wednesday,10:52,Change or cancel an appointment,1,1.2,no
+Wednesday,10:52,Change or cancel an appointment,1,3.8,yes
+Wednesday,10:53,Book a new appointment,1,4.1,yes
+Wednesday,10:53,Check when an appointment is,1,3.8,no
+Wednesday,10:54,Book a new appointment,1,4.2,no
+Wednesday,10:56,Ask about a prescription,1,0.4,no
+Wednesday,10:57,Change or cancel an appointment,2,1.5,yes
+Wednesday,10:58,Ask about a test result,1,1.3,no
+Wednesday,11:05,Ask about a test result,1,0.0,yes
+Wednesday,11:06,Something else,1,0.0,yes
+Wednesday,11:07,Change or cancel an appointment,1,0.0,yes
+Wednesday,11:08,Check when an appointment is,1,0.9,no
+Wednesday,11:12,Ask about a prescription,1,1.1,yes
+Wednesday,11:12,Book a new appointment,2,0.7,yes
+Wednesday,11:13,Ask about a prescription,1,2.8,yes
+Wednesday,11:14,Ask about a prescription,1,2.4,no
+Wednesday,11:15,Check when an appointment is,2,0.2,no
+Wednesday,11:15,Ask about a prescription,2,1.7,yes
+Wednesday,11:16,Change or cancel an appointment,1,1.0,no
+Wednesday,11:17,Book a new appointment,1,2.6,yes
+Wednesday,11:21,Check when an appointment is,3,0.3,yes
+Wednesday,11:23,Change or cancel an appointment,1,0.7,yes
+Wednesday,11:24,Ask about a prescription,2,1.3,yes
+Wednesday,11:24,Check when an appointment is,1,2.2,yes
+Wednesday,11:24,Book a new appointment,1,1.7,no
+Wednesday,11:26,Book a new appointment,2,1.5,yes
+Wednesday,11:28,Change or cancel an appointment,1,0.9,yes
+Wednesday,11:30,Check when an appointment is,1,1.8,yes
+Wednesday,11:30,Check when an appointment is,1,2.7,yes
+Wednesday,11:34,Check when an appointment is,2,0.0,yes
+Wednesday,11:39,Change or cancel an appointment,1,0.0,yes
+Wednesday,11:40,Change or cancel an appointment,1,0.0,yes
+Wednesday,11:40,Ask about a test result,1,1.8,yes
+Wednesday,11:44,Change or cancel an appointment,1,0.8,no
+Wednesday,11:45,Change or cancel an appointment,2,0.4,yes
+Wednesday,11:46,Ask about a test result,2,0.0,yes
+Wednesday,11:47,Something else,1,1.1,yes
+Wednesday,11:48,Ask about a prescription,1,0.1,yes
+Wednesday,11:50,Something else,1,1.5,yes
+Wednesday,11:50,Ask about a test result,1,1.8,yes
+Wednesday,11:52,Change or cancel an appointment,1,2.8,yes
+Wednesday,11:53,Change or cancel an appointment,1,1.9,yes
+Wednesday,11:54,Check when an appointment is,1,1.4,yes
+Wednesday,12:04,Book a new appointment,1,0.0,yes
+Wednesday,12:07,Check when an appointment is,1,0.0,yes
+Wednesday,12:08,Book a new appointment,1,2.5,yes
+Wednesday,12:09,Ask about a prescription,1,5.2,yes
+Wednesday,12:15,Ask about a prescription,1,0.6,no
+Wednesday,12:19,Ask about a prescription,1,0.0,yes
+Wednesday,12:21,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:24,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:25,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:44,Change or cancel an appointment,2,0.0,yes
+Wednesday,12:46,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:49,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:49,Ask about a test result,1,0.0,yes
+Wednesday,12:51,Change or cancel an appointment,1,0.6,yes
+Wednesday,12:53,Change or cancel an appointment,1,0.0,yes
+Wednesday,12:54,Ask about a test result,1,0.1,yes
+Wednesday,12:55,Ask about a test result,1,2.4,no
+Wednesday,13:01,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:02,Check when an appointment is,1,0.0,yes
+Wednesday,13:02,Change or cancel an appointment,1,0.8,yes
+Wednesday,13:03,Change or cancel an appointment,1,1.4,yes
+Wednesday,13:07,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:10,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:14,Book a new appointment,1,0.0,yes
+Wednesday,13:16,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:18,Ask about a test result,2,1.1,yes
+Wednesday,13:20,Ask about a prescription,1,0.1,yes
+Wednesday,13:24,Ask about a test result,1,0.0,yes
+Wednesday,13:26,Change or cancel an appointment,1,0.7,no
+Wednesday,13:28,Book a new appointment,1,0.0,yes
+Wednesday,13:31,Ask about a letter,1,0.0,yes
+Wednesday,13:32,Change or cancel an appointment,1,3.6,yes
+Wednesday,13:33,Book a new appointment,1,2.0,no
+Wednesday,13:35,Check when an appointment is,1,2.8,yes
+Wednesday,13:35,Check when an appointment is,1,1.6,no
+Wednesday,13:41,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:55,Change or cancel an appointment,1,0.0,yes
+Wednesday,13:56,Book a new appointment,1,0.0,yes
+Wednesday,14:04,Change or cancel an appointment,1,0.0,yes
+Wednesday,14:07,Change or cancel an appointment,2,0.0,yes
+Wednesday,14:08,Change or cancel an appointment,1,2.1,yes
+Wednesday,14:11,Ask about a prescription,1,0.5,no
+Wednesday,14:13,Check when an appointment is,1,0.0,yes
+Wednesday,14:16,Ask about a test result,1,0.0,yes
+Wednesday,14:18,Change or cancel an appointment,1,0.0,yes
+Wednesday,14:18,Change or cancel an appointment,1,1.8,no
+Wednesday,14:18,Ask about a letter,1,1.3,yes
+Wednesday,14:19,Change or cancel an appointment,1,0.7,no
+Wednesday,14:20,Change or cancel an appointment,1,0.6,yes
+Wednesday,14:22,Book a new appointment,1,0.3,no
+Wednesday,14:23,Change or cancel an appointment,1,0.0,yes
+Wednesday,14:28,Change or cancel an appointment,2,0.0,yes
+Wednesday,14:32,Change or cancel an appointment,1,0.0,yes
+Wednesday,14:33,Check when an appointment is,2,0.0,yes
+Wednesday,14:34,Book a new appointment,1,1.0,yes
+Wednesday,14:35,Book a new appointment,1,3.6,yes
+Wednesday,14:38,Change or cancel an appointment,1,0.7,yes
+Wednesday,14:39,Ask about a prescription,2,1.8,yes
+Wednesday,14:41,Book a new appointment,1,0.8,no
+Wednesday,14:52,Check when an appointment is,1,0.0,yes
+Wednesday,14:55,Ask about a prescription,1,0.0,yes
+Wednesday,14:55,Change or cancel an appointment,1,0.0,yes
+Wednesday,14:57,Change or cancel an appointment,1,0.5,yes
+Wednesday,14:59,Change or cancel an appointment,2,0.9,yes
+Wednesday,15:00,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:02,Book a new appointment,1,1.5,yes
+Wednesday,15:04,Change or cancel an appointment,1,0.3,yes
+Wednesday,15:04,Book a new appointment,1,2.8,yes
+Wednesday,15:08,Book a new appointment,1,1.8,yes
+Wednesday,15:12,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:14,Something else,1,0.0,yes
+Wednesday,15:17,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:18,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:19,Ask about a test result,1,0.0,yes
+Wednesday,15:21,Check when an appointment is,1,1.9,no
+Wednesday,15:23,Book a new appointment,2,1.6,yes
+Wednesday,15:25,Ask about a prescription,1,1.5,yes
+Wednesday,15:25,Change or cancel an appointment,1,0.6,no
+Wednesday,15:27,Check when an appointment is,1,0.0,yes
+Wednesday,15:34,Book a new appointment,1,0.0,yes
+Wednesday,15:37,Ask about a prescription,1,0.0,yes
+Wednesday,15:37,Ask about a prescription,1,0.1,yes
+Wednesday,15:42,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:46,Book a new appointment,1,0.0,yes
+Wednesday,15:50,Check when an appointment is,1,0.0,yes
+Wednesday,15:53,Book a new appointment,1,0.0,yes
+Wednesday,15:55,Change or cancel an appointment,1,0.0,yes
+Wednesday,15:56,Check when an appointment is,2,0.0,yes
+Wednesday,15:56,Ask about a prescription,1,2.6,yes
+Wednesday,15:58,Ask about a test result,1,1.7,yes
+Wednesday,15:58,Change or cancel an appointment,1,4.1,yes
+Wednesday,16:00,Book a new appointment,1,7.1,yes
+Wednesday,16:06,Book a new appointment,1,1.0,no
+Wednesday,16:17,Book a new appointment,2,0.0,yes
+Wednesday,16:17,Check when an appointment is,1,0.0,yes
+Wednesday,16:21,Book a new appointment,1,0.0,yes
+Wednesday,16:22,Ask about a prescription,1,0.0,yes
+Wednesday,16:23,Ask about a letter,1,2.1,no
+Wednesday,16:27,Check when an appointment is,1,0.0,yes
+Wednesday,16:31,Change or cancel an appointment,1,0.0,yes
+Wednesday,16:36,Ask about a prescription,1,0.0,yes
+Wednesday,16:41,Check when an appointment is,1,0.0,yes
+Wednesday,16:41,Something else,1,0.0,yes
+Wednesday,16:50,Ask about a test result,1,0.0,yes
+Wednesday,16:55,Check when an appointment is,1,0.0,yes
+Wednesday,16:55,Ask about a prescription,1,0.0,yes
+Wednesday,16:56,Book a new appointment,1,0.7,no
+Wednesday,16:58,Ask about a letter,2,0.2,yes
+Thursday,08:30,Ask about a test result,1,0.0,yes
+Thursday,08:31,Change or cancel an appointment,1,0.0,yes
+Thursday,08:32,Change or cancel an appointment,1,0.7,yes
+Thursday,08:34,Change or cancel an appointment,1,1.2,yes
+Thursday,08:34,Check when an appointment is,1,0.7,no
+Thursday,08:34,Ask about a test result,1,0.7,no
+Thursday,08:34,Change or cancel an appointment,1,2.2,yes
+Thursday,08:36,Check when an appointment is,1,0.6,no
+Thursday,08:37,Change or cancel an appointment,1,1.3,yes
+Thursday,08:39,Book a new appointment,1,3.7,yes
+Thursday,08:40,Change or cancel an appointment,1,1.1,no
+Thursday,08:41,Ask about a test result,1,4.1,no
+Thursday,08:42,Book a new appointment,1,2.9,yes
+Thursday,08:44,Change or cancel an appointment,1,5.3,yes
+Thursday,08:45,Book a new appointment,1,1.7,no
+Thursday,08:45,Check when an appointment is,1,0.5,no
+Thursday,08:46,Book a new appointment,1,3.6,no
+Thursday,08:48,Book a new appointment,1,1.9,yes
+Thursday,08:50,Change or cancel an appointment,1,1.1,yes
+Thursday,08:50,Ask about a test result,2,2.0,no
+Thursday,08:51,Check when an appointment is,1,2.0,no
+Thursday,08:52,Ask about a test result,1,1.2,yes
+Thursday,08:54,Ask about a prescription,1,2.6,no
+Thursday,08:54,Ask about a prescription,1,3.6,yes
+Thursday,08:54,Book a new appointment,1,3.6,no
+Thursday,08:55,Ask about a prescription,1,2.1,no
+Thursday,08:56,Change or cancel an appointment,1,3.4,yes
+Thursday,08:57,Something else,1,3.0,yes
+Thursday,08:58,Change or cancel an appointment,1,1.1,no
+Thursday,08:58,Ask about a prescription,1,0.2,no
+Thursday,08:58,Ask about a test result,1,0.0,no
+Thursday,08:59,Check when an appointment is,1,2.1,yes
+Thursday,09:00,Book a new appointment,1,2.6,yes
+Thursday,09:00,Change or cancel an appointment,1,4.1,yes
+Thursday,09:01,Ask about a test result,1,5.1,yes
+Thursday,09:01,Book a new appointment,2,1.1,no
+Thursday,09:02,Book a new appointment,1,7.3,yes
+Thursday,09:03,Ask about a test result,1,1.7,no
+Thursday,09:06,Ask about a prescription,2,3.6,yes
+Thursday,09:09,Change or cancel an appointment,1,2.5,yes
+Thursday,09:10,Change or cancel an appointment,1,1.5,no
+Thursday,09:12,Book a new appointment,1,2.2,yes
+Thursday,09:12,Ask about a test result,1,0.5,no
+Thursday,09:17,Change or cancel an appointment,1,0.0,yes
+Thursday,09:18,Check when an appointment is,2,0.2,yes
+Thursday,09:18,Change or cancel an appointment,1,0.1,yes
+Thursday,09:18,Book a new appointment,2,1.2,yes
+Thursday,09:18,Check when an appointment is,1,3.0,yes
+Thursday,09:19,Check when an appointment is,1,3.8,yes
+Thursday,09:19,Change or cancel an appointment,1,5.6,yes
+Thursday,09:22,Change or cancel an appointment,1,5.1,yes
+Thursday,09:23,Ask about a prescription,2,0.9,no
+Thursday,09:24,Change or cancel an appointment,1,4.1,yes
+Thursday,09:25,Change or cancel an appointment,2,2.8,no
+Thursday,09:25,Change or cancel an appointment,2,6.5,yes
+Thursday,09:27,Ask about a prescription,2,3.7,no
+Thursday,09:28,Change or cancel an appointment,1,5.2,yes
+Thursday,09:28,Change or cancel an appointment,1,1.7,no
+Thursday,09:30,Change or cancel an appointment,1,1.9,no
+Thursday,09:33,Check when an appointment is,1,2.4,yes
+Thursday,09:34,Ask about a test result,1,2.5,yes
+Thursday,09:34,Book a new appointment,1,2.7,yes
+Thursday,09:34,Book a new appointment,1,1.3,no
+Thursday,09:35,Check when an appointment is,1,6.8,yes
+Thursday,09:35,Change or cancel an appointment,1,3.4,no
+Thursday,09:37,Ask about a test result,3,3.8,no
+Thursday,09:39,Change or cancel an appointment,1,0.6,no
+Thursday,09:39,Change or cancel an appointment,1,2.8,yes
+Thursday,09:40,Ask about a letter,1,0.5,no
+Thursday,09:42,Ask about a test result,1,0.2,no
+Thursday,09:45,Book a new appointment,1,0.1,yes
+Thursday,09:46,Change or cancel an appointment,3,0.0,yes
+Thursday,09:46,Book a new appointment,1,1.5,no
+Thursday,09:51,Ask about a test result,1,0.0,yes
+Thursday,09:52,Ask about a prescription,1,0.0,yes
+Thursday,09:52,Change or cancel an appointment,1,1.0,no
+Thursday,09:53,Ask about a test result,1,1.1,yes
+Thursday,09:54,Book a new appointment,3,0.9,yes
+Thursday,09:55,Change or cancel an appointment,2,5.4,yes
+Thursday,09:56,Book a new appointment,1,5.7,yes
+Thursday,09:56,Change or cancel an appointment,1,3.6,no
+Thursday,09:56,Change or cancel an appointment,1,6.9,yes
+Thursday,09:58,Change or cancel an appointment,1,3.6,no
+Thursday,10:00,Ask about a prescription,3,0.1,no
+Thursday,10:00,Ask about a prescription,1,1.9,no
+Thursday,10:07,Change or cancel an appointment,1,0.8,yes
+Thursday,10:07,Ask about a test result,1,2.9,no
+Thursday,10:08,Ask about a prescription,1,2.2,yes
+Thursday,10:08,Something else,1,2.7,no
+Thursday,10:09,Change or cancel an appointment,1,3.6,yes
+Thursday,10:09,Change or cancel an appointment,1,1.4,no
+Thursday,10:12,Change or cancel an appointment,1,1.7,yes
+Thursday,10:12,Check when an appointment is,1,3.6,yes
+Thursday,10:13,Ask about a letter,1,3.7,no
+Thursday,10:14,Book a new appointment,1,4.4,yes
+Thursday,10:15,Change or cancel an appointment,1,2.1,no
+Thursday,10:16,Ask about a test result,2,4.0,no
+Thursday,10:16,Change or cancel an appointment,1,3.9,yes
+Thursday,10:16,Ask about a test result,1,5.7,yes
+Thursday,10:17,Book a new appointment,1,6.1,no
+Thursday,10:17,Change or cancel an appointment,1,1.9,no
+Thursday,10:18,Change or cancel an appointment,2,6.1,yes
+Thursday,10:18,Book a new appointment,1,1.7,no
+Thursday,10:18,Change or cancel an appointment,1,7.4,no
+Thursday,10:18,Change or cancel an appointment,1,0.5,no
+Thursday,10:19,Change or cancel an appointment,2,10.7,yes
+Thursday,10:19,Change or cancel an appointment,1,3.2,no
+Thursday,10:20,Something else,1,7.5,no
+Thursday,10:22,Check when an appointment is,1,8.1,yes
+Thursday,10:22,Book a new appointment,2,8.2,no
+Thursday,10:23,Ask about a letter,2,0.7,no
+Thursday,10:24,Book a new appointment,1,4.0,no
+Thursday,10:24,Change or cancel an appointment,1,0.7,no
+Thursday,10:24,Check when an appointment is,1,0.6,no
+Thursday,10:25,Ask about a prescription,3,7.6,yes
+Thursday,10:26,Change or cancel an appointment,2,3.1,no
+Thursday,10:27,Book a new appointment,1,7.4,no
+Thursday,10:29,Ask about a letter,2,5.7,yes
+Thursday,10:29,Ask about a test result,1,0.2,no
+Thursday,10:29,Book a new appointment,2,0.8,no
+Thursday,10:32,Ask about a letter,1,3.7,yes
+Thursday,10:32,Change or cancel an appointment,1,4.7,no
+Thursday,10:33,Change or cancel an appointment,1,1.0,no
+Thursday,10:34,Change or cancel an appointment,2,2.9,yes
+Thursday,10:35,Check when an appointment is,1,4.4,yes
+Thursday,10:35,Change or cancel an appointment,1,0.4,no
+Thursday,10:37,Ask about a test result,1,3.4,yes
+Thursday,10:40,Check when an appointment is,1,2.7,no
+Thursday,10:43,Check when an appointment is,1,0.0,yes
+Thursday,10:44,Book a new appointment,1,0.7,yes
+Thursday,10:46,Book a new appointment,1,0.0,yes
+Thursday,10:49,Check when an appointment is,1,0.0,yes
+Thursday,10:55,Change or cancel an appointment,2,0.0,yes
+Thursday,10:56,Book a new appointment,3,0.0,yes
+Thursday,10:57,Change or cancel an appointment,1,2.1,yes
+Thursday,10:59,Ask about a test result,1,2.4,no
+Thursday,10:59,Book a new appointment,2,3.3,yes
+Thursday,11:00,Check when an appointment is,1,2.7,yes
+Thursday,11:01,Change or cancel an appointment,1,3.8,yes
+Thursday,11:01,Change or cancel an appointment,2,7.1,yes
+Thursday,11:02,Ask about a test result,3,3.0,no
+Thursday,11:06,Change or cancel an appointment,1,1.9,no
+Thursday,11:11,Change or cancel an appointment,2,0.0,yes
+Thursday,11:14,Ask about a test result,1,0.0,yes
+Thursday,11:15,Change or cancel an appointment,1,0.0,yes
+Thursday,11:15,Change or cancel an appointment,1,1.9,yes
+Thursday,11:17,Change or cancel an appointment,1,1.1,yes
+Thursday,11:17,Book a new appointment,2,2.7,yes
+Thursday,11:19,Ask about a test result,2,2.2,no
+Thursday,11:21,Ask about a test result,2,2.1,yes
+Thursday,11:22,Ask about a test result,4,2.6,yes
+Thursday,11:22,Something else,1,0.0,no
+Thursday,11:23,Ask about a letter,3,0.9,no
+Thursday,11:24,Check when an appointment is,1,3.3,yes
+Thursday,11:24,Change or cancel an appointment,1,3.8,yes
+Thursday,11:25,Book a new appointment,1,3.6,yes
+Thursday,11:26,Check when an appointment is,1,5.9,no
+Thursday,11:27,Change or cancel an appointment,3,2.3,no
+Thursday,11:28,Book a new appointment,1,3.7,no
+Thursday,11:31,Change or cancel an appointment,2,1.3,yes
+Thursday,11:32,Something else,1,1.1,yes
+Thursday,11:43,Book a new appointment,1,0.0,yes
+Thursday,11:54,Book a new appointment,1,0.0,yes
+Thursday,11:55,Something else,1,0.0,yes
+Thursday,11:55,Book a new appointment,1,1.9,no
+Thursday,11:56,Check when an appointment is,1,2.3,yes
+Thursday,11:56,Ask about a prescription,1,0.7,no
+Thursday,12:00,Check when an appointment is,1,0.0,yes
+Thursday,12:04,Check when an appointment is,1,0.0,yes
+Thursday,12:06,Book a new appointment,2,0.0,yes
+Thursday,12:10,Ask about a letter,4,0.0,yes
+Thursday,12:14,Check when an appointment is,1,0.0,yes
+Thursday,12:21,Change or cancel an appointment,1,0.0,yes
+Thursday,12:28,Ask about a test result,1,0.0,yes
+Thursday,12:29,Ask about a prescription,1,0.0,yes
+Thursday,12:29,Book a new appointment,1,1.9,no
+Thursday,12:29,Ask about a prescription,1,1.6,no
+Thursday,12:33,Change or cancel an appointment,1,0.0,yes
+Thursday,12:40,Ask about a prescription,1,0.0,yes
+Thursday,12:40,Something else,1,0.0,yes
+Thursday,12:45,Book a new appointment,1,0.0,yes
+Thursday,12:46,Something else,1,0.0,yes
+Thursday,12:48,Ask about a test result,1,0.6,yes
+Thursday,12:49,Book a new appointment,1,0.0,yes
+Thursday,12:51,Check when an appointment is,1,2.2,yes
+Thursday,12:55,Book a new appointment,2,0.0,yes
+Thursday,12:57,Change or cancel an appointment,1,1.5,yes
+Thursday,12:58,Change or cancel an appointment,1,2.7,yes
+Thursday,13:00,Change or cancel an appointment,1,1.4,yes
+Thursday,13:01,Ask about a letter,1,1.4,no
+Thursday,13:02,Ask about a letter,1,2.5,yes
+Thursday,13:05,Something else,1,0.5,yes
+Thursday,13:06,Change or cancel an appointment,1,2.7,yes
+Thursday,13:08,Book a new appointment,1,2.8,yes
+Thursday,13:09,Book a new appointment,1,2.4,no
+Thursday,13:09,Book a new appointment,1,4.2,yes
+Thursday,13:16,Change or cancel an appointment,1,0.5,yes
+Thursday,13:23,Ask about a letter,1,0.0,yes
+Thursday,13:24,Book a new appointment,1,0.0,yes
+Thursday,13:26,Book a new appointment,2,0.0,yes
+Thursday,13:28,Change or cancel an appointment,1,0.0,yes
+Thursday,13:31,Check when an appointment is,1,1.1,yes
+Thursday,13:36,Ask about a test result,1,0.0,yes
+Thursday,13:37,Change or cancel an appointment,1,0.0,yes
+Thursday,13:39,Ask about a test result,1,0.2,no
+Thursday,13:40,Change or cancel an appointment,1,2.0,yes
+Thursday,13:41,Check when an appointment is,1,1.5,yes
+Thursday,13:44,Change or cancel an appointment,1,1.2,no
+Thursday,13:45,Change or cancel an appointment,1,0.7,yes
+Thursday,13:49,Ask about a letter,2,0.0,yes
+Thursday,13:50,Ask about a prescription,1,0.0,yes
+Thursday,13:51,Check when an appointment is,1,1.7,yes
+Thursday,13:51,Ask about a test result,1,3.1,no
+Thursday,13:54,Ask about a prescription,1,0.9,yes
+Thursday,13:55,Change or cancel an appointment,1,0.3,no
+Thursday,13:55,Change or cancel an appointment,1,0.0,yes
+Thursday,13:56,Book a new appointment,2,0.9,no
+Thursday,13:57,Book a new appointment,1,1.9,yes
+Thursday,14:01,Ask about a test result,1,0.0,yes
+Thursday,14:04,Ask about a test result,1,0.0,yes
+Thursday,14:05,Check when an appointment is,1,0.0,yes
+Thursday,14:09,Book a new appointment,1,0.0,yes
+Thursday,14:10,Book a new appointment,1,0.0,yes
+Thursday,14:11,Change or cancel an appointment,1,0.0,yes
+Thursday,14:12,Change or cancel an appointment,1,4.8,yes
+Thursday,14:15,Check when an appointment is,1,4.9,no
+Thursday,14:16,Change or cancel an appointment,1,4.2,no
+Thursday,14:18,Change or cancel an appointment,1,2.5,yes
+Thursday,14:24,Change or cancel an appointment,2,0.0,yes
+Thursday,14:27,Change or cancel an appointment,2,0.0,yes
+Thursday,14:30,Check when an appointment is,1,0.0,yes
+Thursday,14:35,Book a new appointment,1,0.0,yes
+Thursday,14:36,Book a new appointment,1,0.0,yes
+Thursday,14:38,Change or cancel an appointment,1,0.8,no
+Thursday,14:39,Ask about a test result,1,0.9,yes
+Thursday,14:43,Ask about a test result,1,0.0,yes
+Thursday,14:45,Book a new appointment,1,0.8,yes
+Thursday,14:51,Book a new appointment,1,0.0,yes
+Thursday,14:53,Change or cancel an appointment,1,0.0,yes
+Thursday,14:54,Ask about a prescription,1,0.0,yes
+Thursday,15:04,Book a new appointment,1,0.0,yes
+Thursday,15:05,Check when an appointment is,2,0.0,yes
+Thursday,15:07,Ask about a test result,1,0.0,yes
+Thursday,15:09,Change or cancel an appointment,1,0.0,yes
+Thursday,15:13,Change or cancel an appointment,1,0.7,yes
+Thursday,15:18,Book a new appointment,1,0.0,yes
+Thursday,15:20,Change or cancel an appointment,1,0.0,yes
+Thursday,15:24,Change or cancel an appointment,1,0.0,yes
+Thursday,15:26,Ask about a test result,1,0.0,yes
+Thursday,15:27,Book a new appointment,1,1.2,yes
+Thursday,15:28,Change or cancel an appointment,1,3.4,yes
+Thursday,15:30,Change or cancel an appointment,1,2.5,no
+Thursday,15:34,Ask about a prescription,1,0.0,yes
+Thursday,15:34,Check when an appointment is,1,0.4,no
+Thursday,15:35,Check when an appointment is,1,0.0,yes
+Thursday,15:36,Ask about a test result,1,1.8,yes
+Thursday,15:37,Book a new appointment,1,2.1,yes
+Thursday,15:37,Something else,1,0.3,no
+Thursday,15:41,Change or cancel an appointment,1,2.2,no
+Thursday,15:43,Ask about a test result,1,0.0,yes
+Thursday,15:45,Check when an appointment is,1,1.5,yes
+Thursday,15:46,Change or cancel an appointment,1,1.6,yes
+Thursday,15:53,Change or cancel an appointment,2,0.0,yes
+Thursday,15:57,Book a new appointment,1,0.0,yes
+Thursday,15:58,Change or cancel an appointment,1,0.0,yes
+Thursday,15:58,Change or cancel an appointment,1,1.8,yes
+Thursday,16:14,Change or cancel an appointment,1,0.0,yes
+Thursday,16:18,Check when an appointment is,1,0.0,yes
+Thursday,16:20,Ask about a test result,1,0.0,yes
+Thursday,16:23,Book a new appointment,1,0.0,yes
+Thursday,16:27,Check when an appointment is,2,0.0,yes
+Thursday,16:32,Ask about a prescription,1,0.0,yes
+Thursday,16:32,Check when an appointment is,1,0.0,yes
+Thursday,16:36,Check when an appointment is,1,0.0,yes
+Thursday,16:42,Change or cancel an appointment,1,0.0,yes
+Thursday,16:46,Change or cancel an appointment,1,0.0,yes
+Thursday,16:56,Change or cancel an appointment,1,0.0,yes
+Friday,08:30,Book a new appointment,1,0.0,yes
+Friday,08:31,Change or cancel an appointment,1,0.0,yes
+Friday,08:32,Book a new appointment,1,3.4,yes
+Friday,08:33,Change or cancel an appointment,1,1.5,no
+Friday,08:33,Change or cancel an appointment,1,1.9,no
+Friday,08:34,Ask about a letter,1,4.5,yes
+Friday,08:35,Ask about a prescription,1,3.0,no
+Friday,08:36,Ask about a test result,1,3.5,yes
+Friday,08:37,Change or cancel an appointment,1,3.9,yes
+Friday,08:38,Book a new appointment,1,5.1,yes
+Friday,08:41,Ask about a test result,1,0.1,no
+Friday,08:42,Check when an appointment is,1,4.6,yes
+Friday,08:42,Check when an appointment is,1,4.9,yes
+Friday,08:43,Ask about a test result,1,5.6,yes
+Friday,08:44,Change or cancel an appointment,1,3.0,no
+Friday,08:44,Check when an appointment is,1,2.2,no
+Friday,08:45,Change or cancel an appointment,1,2.6,no
+Friday,08:46,Check when an appointment is,1,4.4,yes
+Friday,08:46,Book a new appointment,1,4.8,yes
+Friday,08:47,Check when an appointment is,1,5.3,yes
+Friday,08:49,Ask about a prescription,1,4.3,no
+Friday,08:49,Ask about a prescription,1,1.0,no
+Friday,08:49,Ask about a test result,1,7.2,yes
+Friday,08:49,Ask about a test result,1,9.1,yes
+Friday,08:49,Book a new appointment,1,0.4,no
+Friday,08:50,Change or cancel an appointment,1,2.3,no
+Friday,08:51,Ask about a test result,1,0.2,no
+Friday,08:51,Change or cancel an appointment,1,1.1,no
+Friday,08:53,Book a new appointment,1,0.7,no
+Friday,08:53,Book a new appointment,1,3.7,no
+Friday,08:53,Change or cancel an appointment,1,0.5,no
+Friday,08:54,Change or cancel an appointment,1,4.8,yes
+Friday,08:54,Book a new appointment,1,3.6,no
+Friday,08:55,Ask about a prescription,1,1.3,no
+Friday,08:56,Ask about a prescription,2,4.8,no
+Friday,08:56,Check when an appointment is,1,5.1,yes
+Friday,08:57,Book a new appointment,1,7.6,no
+Friday,08:57,Ask about a test result,1,0.9,no
+Friday,08:57,Book a new appointment,1,2.5,no
+Friday,08:58,Check when an appointment is,1,1.3,no
+Friday,08:59,Book a new appointment,1,4.8,no
+Friday,09:03,Change or cancel an appointment,1,2.1,yes
+Friday,09:03,Book a new appointment,2,2.4,yes
+Friday,09:06,Ask about a test result,2,2.3,no
+Friday,09:07,Check when an appointment is,1,1.1,no
+Friday,09:07,Change or cancel an appointment,2,1.5,no
+Friday,09:08,Change or cancel an appointment,2,0.5,yes
+Friday,09:08,Ask about a test result,1,0.8,no
+Friday,09:09,Change or cancel an appointment,1,1.3,yes
+Friday,09:10,Change or cancel an appointment,1,2.1,yes
+Friday,09:11,Ask about a prescription,1,0.1,no
+Friday,09:11,Book a new appointment,2,0.0,no
+Friday,09:11,Something else,1,1.5,yes
+Friday,09:13,Ask about a prescription,1,3.3,yes
+Friday,09:13,Ask about a test result,1,3.9,yes
+Friday,09:14,Ask about a test result,1,1.4,no
+Friday,09:14,Book a new appointment,1,3.9,no
+Friday,09:17,Book a new appointment,1,1.7,yes
+Friday,09:22,Ask about a prescription,2,0.0,yes
+Friday,09:23,Ask about a test result,1,0.0,yes
+Friday,09:23,Check when an appointment is,1,0.9,no
+Friday,09:23,Change or cancel an appointment,1,1.9,yes
+Friday,09:24,Change or cancel an appointment,2,0.1,no
+Friday,09:25,Book a new appointment,1,0.1,yes
+Friday,09:26,Book a new appointment,1,0.1,no
+Friday,09:26,Book a new appointment,2,0.4,yes
+Friday,09:26,Something else,1,3.7,yes
+Friday,09:30,Change or cancel an appointment,2,1.5,yes
+Friday,09:31,Check when an appointment is,1,2.6,no
+Friday,09:32,Check when an appointment is,1,2.6,yes
+Friday,09:33,Change or cancel an appointment,1,3.1,yes
+Friday,09:33,Change or cancel an appointment,1,3.4,no
+Friday,09:33,Change or cancel an appointment,1,2.0,no
+Friday,09:34,Book a new appointment,1,1.2,no
+Friday,09:34,Change or cancel an appointment,3,2.7,yes
+Friday,09:34,Something else,1,1.6,no
+Friday,09:34,Change or cancel an appointment,1,4.6,no
+Friday,09:34,Book a new appointment,3,5.2,yes
+Friday,09:35,Change or cancel an appointment,2,0.1,no
+Friday,09:36,Book a new appointment,2,4.7,no
+Friday,09:36,Change or cancel an appointment,1,3.4,no
+Friday,09:36,Ask about a test result,3,5.6,no
+Friday,09:37,Book a new appointment,1,5.3,yes
+Friday,09:37,Change or cancel an appointment,1,6.2,no
+Friday,09:38,Check when an appointment is,2,1.4,no
+Friday,09:38,Change or cancel an appointment,1,7.1,no
+Friday,09:39,Ask about a prescription,1,0.0,no
+Friday,09:39,Change or cancel an appointment,1,3.5,no
+Friday,09:40,Check when an appointment is,1,5.2,no
+Friday,09:42,Ask about a test result,1,4.0,yes
+Friday,09:43,Ask about a test result,1,1.8,no
+Friday,09:44,Ask about a letter,1,3.8,yes
+Friday,09:44,Book a new appointment,1,2.2,no
+Friday,09:45,Change or cancel an appointment,1,4.7,yes
+Friday,09:45,Change or cancel an appointment,1,0.7,no
+Friday,09:46,Book a new appointment,1,3.0,no
+Friday,09:46,Book a new appointment,1,3.1,no
+Friday,09:47,Book a new appointment,2,3.3,yes
+Friday,09:48,Change or cancel an appointment,1,1.4,no
+Friday,09:48,Change or cancel an appointment,1,1.0,no
+Friday,09:49,Check when an appointment is,1,3.3,yes
+Friday,09:49,Change or cancel an appointment,1,3.3,yes
+Friday,09:49,Check when an appointment is,1,5.4,yes
+Friday,09:49,Check when an appointment is,1,2.4,no
+Friday,09:50,Ask about a test result,2,0.1,no
+Friday,09:52,Book a new appointment,2,0.5,no
+Friday,09:53,Ask about a test result,1,2.6,yes
+Friday,09:55,Change or cancel an appointment,2,2.0,yes
+Friday,09:55,Check when an appointment is,1,3.5,yes
+Friday,09:55,Ask about a prescription,2,0.5,no
+Friday,09:55,Ask about a prescription,1,5.1,yes
+Friday,09:55,Book a new appointment,1,4.0,no
+Friday,09:58,Change or cancel an appointment,1,1.4,no
+Friday,09:58,Ask about a test result,2,2.5,no
+Friday,09:58,Ask about a letter,1,3.0,yes
+Friday,09:58,Book a new appointment,1,4.9,no
+Friday,10:00,Check when an appointment is,2,3.4,yes
+Friday,10:01,Change or cancel an appointment,1,4.6,yes
+Friday,10:01,Change or cancel an appointment,1,4.1,yes
+Friday,10:02,Change or cancel an appointment,1,6.9,yes
+Friday,10:02,Book a new appointment,1,3.5,no
+Friday,10:02,Change or cancel an appointment,1,0.2,no
+Friday,10:04,Change or cancel an appointment,1,3.5,no
+Friday,10:05,Book a new appointment,1,3.4,no
+Friday,10:05,Change or cancel an appointment,1,0.2,no
+Friday,10:07,Change or cancel an appointment,2,2.6,no
+Friday,10:08,Ask about a prescription,1,1.3,yes
+Friday,10:09,Change or cancel an appointment,1,2.7,no
+Friday,10:10,Check when an appointment is,1,2.5,no
+Friday,10:10,Something else,1,3.4,no
+Friday,10:11,Change or cancel an appointment,1,1.3,no
+Friday,10:12,Change or cancel an appointment,1,2.4,yes
+Friday,10:13,Book a new appointment,1,1.3,no
+Friday,10:15,Book a new appointment,1,0.6,yes
+Friday,10:17,Check when an appointment is,1,1.0,yes
+Friday,10:17,Change or cancel an appointment,1,1.5,yes
+Friday,10:18,Book a new appointment,1,3.3,yes
+Friday,10:19,Ask about a test result,3,0.6,no
+Friday,10:19,Book a new appointment,1,3.2,yes
+Friday,10:19,Check when an appointment is,1,1.2,no
+Friday,10:22,Book a new appointment,1,2.8,yes
+Friday,10:22,Ask about a prescription,1,0.9,no
+Friday,10:23,Book a new appointment,1,3.3,no
+Friday,10:28,Check when an appointment is,1,0.0,yes
+Friday,10:29,Book a new appointment,1,0.0,yes
+Friday,10:29,Ask about a prescription,3,1.9,yes
+Friday,10:29,Book a new appointment,3,0.3,no
+Friday,10:30,Change or cancel an appointment,2,2.0,yes
+Friday,10:30,Book a new appointment,1,2.5,yes
+Friday,10:30,Change or cancel an appointment,1,3.5,no
+Friday,10:31,Change or cancel an appointment,2,1.7,no
+Friday,10:31,Ask about a letter,1,4.8,no
+Friday,10:33,Check when an appointment is,2,4.7,yes
+Friday,10:33,Change or cancel an appointment,1,3.5,no
+Friday,10:33,Book a new appointment,2,3.1,no
+Friday,10:33,Ask about a test result,1,4.7,yes
+Friday,10:34,Ask about a test result,4,0.1,no
+Friday,10:34,Check when an appointment is,2,1.9,no
+Friday,10:35,Check when an appointment is,2,0.6,no
+Friday,10:36,Book a new appointment,3,1.0,no
+Friday,10:36,Check when an appointment is,1,3.7,yes
+Friday,10:37,Book a new appointment,2,3.4,yes
+Friday,10:38,Ask about a test result,1,6.3,yes
+Friday,10:38,Book a new appointment,1,5.0,no
+Friday,10:38,Change or cancel an appointment,2,2.6,no
+Friday,10:39,Change or cancel an appointment,2,3.9,no
+Friday,10:40,Change or cancel an appointment,2,0.9,no
+Friday,10:43,Change or cancel an appointment,2,4.0,yes
+Friday,10:43,Ask about a test result,2,1.5,no
+Friday,10:44,Ask about a prescription,1,5.0,yes
+Friday,10:45,Change or cancel an appointment,2,6.2,yes
+Friday,10:46,Change or cancel an appointment,2,5.1,yes
+Friday,10:53,Check when an appointment is,1,0.2,no
+Friday,10:53,Change or cancel an appointment,1,1.3,yes
+Friday,10:56,Ask about a test result,1,0.6,yes
+Friday,10:57,Ask about a test result,4,0.8,yes
+Friday,10:57,Ask about a prescription,1,4.2,yes
+Friday,10:58,Book a new appointment,2,3.8,yes
+Friday,10:58,Book a new appointment,1,4.6,no
+Friday,10:58,Ask about a letter,1,2.9,no
+Friday,10:58,Ask about a test result,1,1.0,no
+Friday,10:59,Ask about a letter,1,0.2,no
+Friday,11:00,Book a new appointment,1,0.8,no
+Friday,11:00,Ask about a test result,3,3.0,yes
+Friday,11:01,Change or cancel an appointment,3,5.8,yes
+Friday,11:02,Book a new appointment,2,1.9,no
+Friday,11:02,Change or cancel an appointment,1,5.5,yes
+Friday,11:02,Change or cancel an appointment,2,6.1,yes
+Friday,11:03,Check when an appointment is,1,1.3,no
+Friday,11:05,Book a new appointment,1,4.4,yes
+Friday,11:06,Ask about a prescription,1,4.2,yes
+Friday,11:07,Change or cancel an appointment,3,0.3,no
+Friday,11:07,Ask about a prescription,2,4.3,yes
+Friday,11:08,Check when an appointment is,3,5.6,no
+Friday,11:09,Book a new appointment,2,4.0,yes
+Friday,11:10,Ask about a letter,2,0.4,no
+Friday,11:11,Check when an appointment is,1,5.0,yes
+Friday,11:11,Book a new appointment,3,0.8,no
+Friday,11:11,Change or cancel an appointment,2,3.4,no
+Friday,11:12,Change or cancel an appointment,1,4.8,no
+Friday,11:13,Book a new appointment,3,4.0,no
+Friday,11:14,Change or cancel an appointment,3,0.0,no
+Friday,11:15,Change or cancel an appointment,3,1.2,no
+Friday,11:15,Change or cancel an appointment,1,0.3,no
+Friday,11:15,Change or cancel an appointment,1,2.6,no
+Friday,11:17,Book a new appointment,1,0.9,yes
+Friday,11:17,Ask about a test result,1,4.9,yes
+Friday,11:19,Check when an appointment is,2,3.4,no
+Friday,11:19,Ask about a letter,2,3.2,no
+Friday,11:20,Book a new appointment,1,4.4,no
+Friday,11:26,Check when an appointment is,3,0.2,yes
+Friday,11:27,Book a new appointment,4,0.0,yes
+Friday,11:27,Ask about a prescription,1,0.0,yes
+Friday,11:28,Book a new appointment,2,2.1,yes
+Friday,11:28,Book a new appointment,1,2.6,yes
+Friday,11:28,Check when an appointment is,3,5.9,yes
+Friday,11:30,Book a new appointment,2,2.3,no
+Friday,11:32,Ask about a letter,3,4.2,yes
+Friday,11:33,Book a new appointment,1,3.8,no
+Friday,11:34,Ask about a letter,3,0.3,no
+Friday,11:36,Book a new appointment,2,1.5,yes
+Friday,11:38,Book a new appointment,1,1.8,no
+Friday,11:40,Book a new appointment,1,0.1,no
+Friday,11:40,Ask about a test result,1,0.1,no
+Friday,11:40,Something else,1,0.0,yes
+Friday,11:40,Change or cancel an appointment,1,1.8,no
+Friday,11:46,Change or cancel an appointment,2,0.0,yes
+Friday,11:48,Book a new appointment,1,0.0,yes
+Friday,11:48,Change or cancel an appointment,2,0.3,no
+Friday,11:49,Change or cancel an appointment,1,0.9,yes
+Friday,11:51,Change or cancel an appointment,4,1.4,yes
+Friday,11:51,Change or cancel an appointment,1,2.4,yes
+Friday,11:52,Book a new appointment,2,5.5,yes
+Friday,11:52,Ask about a letter,1,1.7,no
+Friday,11:53,Check when an appointment is,4,4.8,yes
+Friday,11:53,Check when an appointment is,1,6.1,yes
+Friday,11:56,Book a new appointment,1,2.0,no
+Friday,11:57,Change or cancel an appointment,4,3.3,yes
+Friday,12:01,Book a new appointment,1,0.5,yes
+Friday,12:02,Book a new appointment,2,2.6,yes
+Friday,12:07,Book a new appointment,1,0.4,yes
+Friday,12:07,Book a new appointment,2,2.9,yes
+Friday,12:19,Ask about a test result,1,0.0,yes
+Friday,12:20,Change or cancel an appointment,1,0.0,yes
+Friday,12:23,Change or cancel an appointment,1,0.0,yes
+Friday,12:25,Change or cancel an appointment,1,0.0,yes
+Friday,12:31,Ask about a letter,4,0.0,yes
+Friday,12:32,Change or cancel an appointment,1,0.0,yes
+Friday,12:33,Book a new appointment,1,1.7,yes
+Friday,12:34,Change or cancel an appointment,1,0.3,yes
+Friday,12:39,Change or cancel an appointment,1,0.0,yes
+Friday,12:40,Book a new appointment,1,0.0,yes
+Friday,12:41,Change or cancel an appointment,1,2.1,yes
+Friday,12:42,Change or cancel an appointment,2,0.4,no
+Friday,12:44,Ask about a test result,1,0.0,yes
+Friday,12:46,Check when an appointment is,1,2.2,yes
+Friday,12:48,Change or cancel an appointment,1,0.5,yes
+Friday,12:57,Book a new appointment,1,0.0,yes
+Friday,12:58,Something else,1,0.0,yes
+Friday,13:01,Ask about a test result,1,1.4,yes
+Friday,13:01,Book a new appointment,1,1.1,no
+Friday,13:01,Check when an appointment is,1,0.3,no
+Friday,13:02,Change or cancel an appointment,1,3.8,yes
+Friday,13:09,Check when an appointment is,1,0.0,yes
+Friday,13:18,Change or cancel an appointment,1,0.0,yes
+Friday,13:19,Ask about a letter,1,0.0,yes
+Friday,13:22,Ask about a test result,1,0.0,yes
+Friday,13:23,Change or cancel an appointment,1,1.0,no
+Friday,13:25,Book a new appointment,1,0.0,yes
+Friday,13:31,Check when an appointment is,1,0.0,yes
+Friday,13:34,Change or cancel an appointment,2,0.0,yes
+Friday,13:39,Book a new appointment,1,0.0,yes
+Friday,13:40,Ask about a letter,1,0.0,yes
+Friday,13:41,Change or cancel an appointment,1,2.5,yes
+Friday,13:44,Book a new appointment,1,1.6,yes
+Friday,13:44,Book a new appointment,1,1.0,no
+Friday,13:46,Ask about a letter,1,0.4,yes
+Friday,13:49,Change or cancel an appointment,1,1.2,yes
+Friday,13:56,Book a new appointment,1,0.0,yes
+Friday,13:56,Change or cancel an appointment,1,0.0,yes
+Friday,13:57,Book a new appointment,2,2.0,yes
+Friday,14:05,Check when an appointment is,1,0.0,yes
+Friday,14:06,Ask about a test result,1,0.0,yes
+Friday,14:07,Change or cancel an appointment,1,0.0,yes
+Friday,14:09,Ask about a test result,1,0.7,yes
+Friday,14:10,Book a new appointment,1,1.6,no
+Friday,14:10,Change or cancel an appointment,1,1.6,yes
+Friday,14:13,Ask about a test result,1,0.5,yes
+Friday,14:15,Change or cancel an appointment,1,0.6,yes
+Friday,14:19,Change or cancel an appointment,1,0.6,yes
+Friday,14:23,Change or cancel an appointment,1,0.0,yes
+Friday,14:23,Book a new appointment,1,0.0,yes
+Friday,14:25,Book a new appointment,1,0.3,no
+Friday,14:26,Check when an appointment is,1,0.4,no
+Friday,14:29,Book a new appointment,1,0.0,yes
+Friday,14:30,Something else,1,0.0,yes
+Friday,14:32,Something else,1,1.2,yes
+Friday,14:34,Ask about a test result,1,0.2,yes
+Friday,14:34,Change or cancel an appointment,1,2.3,yes
+Friday,14:34,Check when an appointment is,1,4.3,no
+Friday,14:35,Ask about a test result,1,5.2,yes
+Friday,14:36,Ask about a prescription,1,0.6,no
+Friday,14:37,Ask about a letter,1,2.2,no
+Friday,14:37,Check when an appointment is,1,3.9,yes
+Friday,14:38,Book a new appointment,2,0.1,no
+Friday,14:44,Check when an appointment is,1,0.5,yes
+Friday,14:44,Check when an appointment is,1,2.3,yes
+Friday,14:49,Ask about a test result,1,0.0,yes
+Friday,14:55,Ask about a letter,1,0.0,yes
+Friday,14:56,Book a new appointment,1,0.0,yes
+Friday,14:59,Check when an appointment is,1,1.5,yes
+Friday,15:00,Check when an appointment is,1,0.5,no
+Friday,15:03,Ask about a letter,1,0.0,yes
+Friday,15:04,Change or cancel an appointment,1,0.0,yes
+Friday,15:05,Change or cancel an appointment,1,2.2,yes
+Friday,15:05,Book a new appointment,1,2.1,yes
+Friday,15:06,Change or cancel an appointment,1,0.2,no
+Friday,15:06,Book a new appointment,1,0.7,no
+Friday,15:09,Change or cancel an appointment,1,0.5,no
+Friday,15:11,Change or cancel an appointment,1,1.2,yes
+Friday,15:11,Book a new appointment,1,3.0,no
+Friday,15:12,Ask about a test result,1,2.0,no
+Friday,15:16,Check when an appointment is,1,0.0,yes
+Friday,15:20,Book a new appointment,3,0.0,yes
+Friday,15:20,Change or cancel an appointment,1,0.0,yes
+Friday,15:22,Check when an appointment is,2,0.4,yes
+Friday,15:23,Something else,1,0.1,yes
+Friday,15:24,Change or cancel an appointment,1,2.2,yes
+Friday,15:26,Book a new appointment,2,5.7,no
+Friday,15:33,Change or cancel an appointment,1,0.0,yes
+Friday,15:34,Check when an appointment is,1,0.0,yes
+Friday,15:37,Change or cancel an appointment,1,0.0,yes
+Friday,15:40,Check when an appointment is,2,0.2,yes
+Friday,15:41,Change or cancel an appointment,1,0.0,yes
+Friday,15:42,Ask about a letter,1,0.0,yes
+Friday,15:47,Change or cancel an appointment,1,0.0,yes
+Friday,15:51,Ask about a prescription,1,0.0,yes
+Friday,15:53,Book a new appointment,1,0.0,yes
+Friday,15:57,Change or cancel an appointment,1,0.0,yes
+Friday,15:58,Change or cancel an appointment,1,0.6,yes
+Friday,15:59,Book a new appointment,1,1.9,no
+Friday,16:11,Ask about a test result,2,0.0,yes
+Friday,16:13,Change or cancel an appointment,1,0.0,yes
+Friday,16:13,Book a new appointment,1,0.8,yes
+Friday,16:15,Ask about a letter,1,0.0,yes
+Friday,16:17,Ask about a test result,1,0.2,yes
+Friday,16:19,Change or cancel an appointment,1,0.0,yes
+Friday,16:21,Book a new appointment,3,0.0,yes
+Friday,16:26,Book a new appointment,1,0.0,yes
+Friday,16:26,Check when an appointment is,1,0.0,yes
+Friday,16:26,Ask about a prescription,1,1.6,yes
+Friday,16:39,Book a new appointment,1,0.0,yes
+Friday,16:40,Book a new appointment,2,0.0,yes
+Friday,16:42,Change or cancel an appointment,1,0.9,yes
+Friday,16:44,Change or cancel an appointment,1,0.5,no
+Friday,16:46,Change or cancel an appointment,1,0.0,yes
+Friday,16:48,Check when an appointment is,1,0.8,yes
+Friday,16:50,Check when an appointment is,1,0.0,yes
+Friday,16:53,Check when an appointment is,1,0.0,yes
+Friday,16:55,Book a new appointment,1,0.0,yes
+Friday,16:55,Ask about a letter,1,0.9,yes
+Friday,16:59,Ask about a test result,1,0.0,yes
